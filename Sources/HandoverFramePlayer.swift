@@ -1,1 +1,60 @@
-aW1wb3J0IEFwcEtpdAppbXBvcnQgQ29yZUdyYXBoaWNzCgovLy8g5pKt5pS+5LuO5Y6f54mI5YmN56uv6YCQ5bin54OY54SZ5Ye65p2l55qE5Y2V5Y+q54yr5Lqk5o6l5Yqo55S744CCCi8vLwovLy8g5q+P5LiA5bin6YO955Sx5Y6f54mIIENhbnZhcyDmuLLmn5PlmajlnKjmtY/op4jlmajph4znnJ/lrp7nu5jliLblkI7lr7zlh7rvvIzlm6DmraTnjKvnmoTlvaLosaHjgIEKLy8vIOWnv+aAgeOAgemFjeiJsumDveS4juWOn+eJiOWujOWFqOS4gOiHtO+8jOS4jeS+nei1luS7u+S9leaJi+WGmei/keS8vOe7mOWItuS7o+eggeOAggovLy8g5q+P5Y+q54yr5Y2V54us54OY54SZ77yIcmVzaWRlbnQgLyB2aXNpdG9y77yJ77yM6L+Z5qC35Y+v5Lul5ZKMIENvb2xDYXQg56iL5bqP5YyW57uY5Yi255qE54yrCi8vLyDoh6rnlLHmt7flkIjvvIzlkIzlk4Hnp43kupLliIfkuZ/kuI3kvJrnvLrluKfjgILng5jnhJnml7blsY/olL3kuobljp/niYjplK7nm5jjgIHpvKDmoIflj4rlhbbpmLTlvbHjgIIKZmluYWwgY2xhc3MgSGFuZG92ZXJGcmFtZVBsYXllciB7CiAgICBzdGF0aWMgbGV0IHNoYXJlZCA9IEhhbmRvdmVyRnJhbWVQbGF5ZXIoKQoKICAgIC8vLyDng5jnhJnlj4LmlbAKICAgIHByaXZhdGUgbGV0IGZwcyA9IDE1CiAgICBwcml2YXRlIGxldCBmcmFtZUNvdW50ID0gMTYwCiAgICBwcml2YXRlIGxldCBzb3VyY2VTaXplID0gQ0dTaXplKHdpZHRoOiA1NjQsIGhlaWdodDogNDgwKQogICAgLy8vIOaJgOacieW4p+WGheWuueeahOWbuuWumuijgeWJquahhu+8iOWOn+eJiOWdkOagh+ezu++8iQogICAgcHJpdmF0ZSBsZXQgY3JvcCA9IENHUmVjdCh4OiA0LCB5OiAxMjAsIHdpZHRoOiA0NjgsIGhlaWdodDogMjI3KQoKICAgIHByaXZhdGUgdmFyIGNhY2hlOiBbU3RyaW5nOiBDR0ltYWdlXSA9IFs6XQogICAgcHJpdmF0ZSB2YXIgY2FjaGVMaW1pdCA9IDQwMAoKICAgIC8vLyAtIFBhcmFtZXRlcnM6CiAgICAvLy8gICAtIGJyZWVkOiBibGFjayAvIHNpYW1lc2UgLyBodWFuZ3pvbmd6aQogICAgLy8vICAgLSByb2xlOiByZXNpZGVudO+8iOaXp+eMq++8ieaIliB2aXNpdG9y77yI5paw54yr77yJCiAgICBmdW5jIGRyYXcoYnJlZWQ6IFN0cmluZywgcm9sZTogU3RyaW5nLCBlbGFwc2VkTXM6IENHRmxvYXQsIGluIGN0eDogQ0dDb250ZXh0KSB7CiAgICAgICAgbGV0IGluZGV4ID0gbWF4KDAsIG1pbihmcmFtZUNvdW50IC0gMSwgSW50KGVsYXBzZWRNcyAvIDEwMDAgKiBDR0Zsb2F0KGZwcykpKSkKICAgICAgICBndWFyZCBsZXQgaW1hZ2UgPSBpbWFnZShicmVlZDogYnJlZWQsIHJvbGU6IHJvbGUsIGluZGV4OiBpbmRleCkgZWxzZSB7IHJldHVybiB9CgogICAgICAgIGxldCBjYW52YXMgPSBDYXRQaHlzaWNzLmNhbnZhc1NpemUKICAgICAgICBsZXQgc3ggPSBjYW52YXMud2lkdGggLyBzb3VyY2VTaXplLndpZHRoCiAgICAgICAgbGV0IHN5ID0gY2FudmFzLmhlaWdodCAvIHNvdXJjZVNpemUuaGVpZ2h0CiAgICAgICAgbGV0IHJlY3QgPSBDR1JlY3QoeDogY3JvcC5taW5YICogc3gsIHk6IGNyb3AubWluWSAqIHN5LAogICAgICAgICAgICAgICAgICAgICAgICAgIHdpZHRoOiBjcm9wLndpZHRoICogc3gsIGhlaWdodDogY3JvcC5oZWlnaHQgKiBzeSkKICAgICAgICBjdHguc2F2ZUdTdGF0ZSgpCiAgICAgICAgY3R4LnNldEFsbG93c0FudGlhbGlhc2luZyh0cnVlKQogICAgICAgIGN0eC5zZXRTaG91bGRBbnRpYWxpYXModHJ1ZSkKICAgICAgICBjdHguaW50ZXJwb2xhdGlvblF1YWxpdHkgPSAuaGlnaAogICAgICAgIC8vIENHSW1hZ2Ug5L2/55So5bem5LiL5Y6f54K577yb5a6/5Li7IE5TVmlldyDmmK8gZmxpcHBlZCDlnZDmoIfns7vvvIznu5jliLbml7bnu5Xnn6nlvaLkuK3lv4Pnv7vovazlm57mnaUKICAgICAgICBjdHgudHJhbnNsYXRlQnkoeDogMCwgeTogcmVjdC5taW5ZICsgcmVjdC5tYXhZKQogICAgICAgIGN0eC5zY2FsZUJ5KHg6IDEsIHk6IC0xKQogICAgICAgIGN0eC5kcmF3KGltYWdlLCBpbjogcmVjdCkKICAgICAgICBjdHgucmVzdG9yZUdTdGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGltYWdlKGJyZWVkOiBTdHJpbmcsIHJvbGU6IFN0cmluZywgaW5kZXg6IEludCkgLT4gQ0dJbWFnZT8gewogICAgICAgIGxldCBrZXkgPSAiXChicmVlZCkvXChyb2xlKS9cKGluZGV4KSIKICAgICAgICBpZiBsZXQgaGl0ID0gY2FjaGVba2V5XSB7IHJldHVybiBoaXQgfQogICAgICAgIGd1YXJkIGxldCByb290ID0gQnVuZGxlLm1haW4ucmVzb3VyY2VVUkw/CiAgICAgICAgICAgICAgICAuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiSGFuZG92ZXJDYXRzIiwgaXNEaXJlY3Rvcnk6IHRydWUpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICBsZXQgdXJsID0gcm9vdC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KGJyZWVkLCBpc0RpcmVjdG9yeTogdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgIC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KHJvbGUsIGlzRGlyZWN0b3J5OiB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoU3RyaW5nKGZvcm1hdDogIiUwNGQucG5nIiwgaW5kZXgpKQogICAgICAgIGd1YXJkIGxldCBzb3VyY2UgPSBDR0ltYWdlU291cmNlQ3JlYXRlV2l0aFVSTCh1cmwgYXMgQ0ZVUkwsIG5pbCksCiAgICAgICAgICAgICAgbGV0IGltYWdlID0gQ0dJbWFnZVNvdXJjZUNyZWF0ZUltYWdlQXRJbmRleChzb3VyY2UsIDAsIG5pbCkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIGlmIGNhY2hlLmNvdW50ID49IGNhY2hlTGltaXQgeyBjYWNoZS5yZW1vdmVBbGwoa2VlcGluZ0NhcGFjaXR5OiB0cnVlKSB9CiAgICAgICAgY2FjaGVba2V5XSA9IGltYWdlCiAgICAgICAgcmV0dXJuIGltYWdlCiAgICB9Cn0K
+import AppKit
+import CoreGraphics
+
+/// 播放从原版前端逐帧烘焙出来的单只猫交接动画。
+///
+/// 每一帧都由原版 Canvas 渲染器在浏览器里真实绘制后导出，因此猫的形象、
+/// 姿态、配色都与原版完全一致，不依赖任何手写近似绘制代码。
+/// 每只猫单独烘焙（resident / visitor），这样可以和 CoolCat 程序化绘制的猫
+/// 自由混合，同品种互切也不会缺帧。烘焙时屏蔽了原版键盘、鼠标及其阴影。
+final class HandoverFramePlayer {
+    static let shared = HandoverFramePlayer()
+
+    /// 烘焙参数
+    private let fps = 15
+    private let frameCount = 160
+    private let sourceSize = CGSize(width: 564, height: 480)
+    /// 所有帧内容的固定裁剪框（原版坐标系）
+    private let crop = CGRect(x: 4, y: 120, width: 468, height: 227)
+
+    private var cache: [String: CGImage] = [:]
+    private var cacheLimit = 400
+
+    /// - Parameters:
+    ///   - breed: black / siamese / huangzongzi
+    ///   - role: resident（旧猫）或 visitor（新猫）
+    func draw(breed: String, role: String, elapsedMs: CGFloat, in ctx: CGContext) {
+        let index = max(0, min(frameCount - 1, Int(elapsedMs / 1000 * CGFloat(fps))))
+        guard let image = image(breed: breed, role: role, index: index) else { return }
+
+        let canvas = CatPhysics.canvasSize
+        let sx = canvas.width / sourceSize.width
+        let sy = canvas.height / sourceSize.height
+        let rect = CGRect(x: crop.minX * sx, y: crop.minY * sy,
+                          width: crop.width * sx, height: crop.height * sy)
+        ctx.saveGState()
+        ctx.setAllowsAntialiasing(true)
+        ctx.setShouldAntialias(true)
+        ctx.interpolationQuality = .high
+        // CGImage 使用左下原点；宿主 NSView 是 flipped 坐标系，绘制时绕矩形中心翻转回来
+        ctx.translateBy(x: 0, y: rect.minY + rect.maxY)
+        ctx.scaleBy(x: 1, y: -1)
+        ctx.draw(image, in: rect)
+        ctx.restoreGState()
+    }
+
+    private func image(breed: String, role: String, index: Int) -> CGImage? {
+        let key = "\(breed)/\(role)/\(index)"
+        if let hit = cache[key] { return hit }
+        guard let root = Bundle.main.resourceURL?
+                .appendingPathComponent("HandoverCats", isDirectory: true) else { return nil }
+        let url = root.appendingPathComponent(breed, isDirectory: true)
+                      .appendingPathComponent(role, isDirectory: true)
+                      .appendingPathComponent(String(format: "%04d.png", index))
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let image = CGImageSourceCreateImageAtIndex(source, 0, nil) else { return nil }
+        if cache.count >= cacheLimit { cache.removeAll(keepingCapacity: true) }
+        cache[key] = image
+        return image
+    }
+}

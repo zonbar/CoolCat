@@ -1,1 +1,78 @@
-aW1wb3J0IEFwcEtpdAppbXBvcnQgQ29yZUdyYXBoaWNzCmltcG9ydCBRdWFydHpDb3JlCgovLy8g5bi46am755S76Z2i6YeM55qE44CM5Y6f54mI54yr44CN5bin5pKt5pS+5Zmo44CCCi8vLwovLy8g5bin55Sx5Y6f54mIIENhbnZhcyDmuLLmn5PlmajlnKjmtY/op4jlmajph4zmjInljp/niYjlp7/mgIHlvJXmk47pgJDluKfnu5jliLblubblr7zlh7rvvIzlj6rmnInnjKvmnKzkvZPvvIwKLy8vIOS4jeWQq+WOn+eJiOmUruebmOm8oOagh+OAgumUruebmOm8oOagh+S7jeeUsSBDb29sQ2F0IOiHquW3seeahOa4suafk+WZqOe7mOWItuOAggpmaW5hbCBjbGFzcyBPcmlnaW5hbENhdEZyYW1lUGxheWVyIHsKICAgIHN0YXRpYyBsZXQgc2hhcmVkID0gT3JpZ2luYWxDYXRGcmFtZVBsYXllcigpCgogICAgcHJpdmF0ZSBsZXQgZnBzID0gMTUKICAgIHByaXZhdGUgbGV0IGZyYW1lQ291bnQgPSAyMzMgICAgICAgICAgLy8gMTUuNXMgQCAxNWZwc++8jOimhuebluWujOaVtOecqOecvOWRqOacnwogICAgcHJpdmF0ZSBsZXQgc291cmNlU2l6ZSA9IENHU2l6ZSh3aWR0aDogNTY0LCBoZWlnaHQ6IDQ4MCkKICAgIC8vLyDljp/niYjlnZDmoIfns7vkuK3njKvmnKzkvZPnmoToo4HliarmoYbvvIjlkKvlsL7lt7TkuI7lsJHph4/nlZnnmb3vvIkKICAgIHByaXZhdGUgbGV0IGNyb3AgPSBDR1JlY3QoeDogMTQ1LCB5OiAxMTIsIHdpZHRoOiAyMTUsIGhlaWdodDogMjQ1KQoKICAgIHByaXZhdGUgdmFyIGNhY2hlOiBbU3RyaW5nOiBDR0ltYWdlXSA9IFs6XQogICAgcHJpdmF0ZSBsZXQgY2FjaGVMaW1pdCA9IDQ4CgogICAgLy8vIOW9k+WJjemAieS4reeahOaYr+S4jeaYr+WOn+eJiOeMq++8m+i/lOWbnuWOn+eJiOWTgeenjeWQje+8iGJsYWNrIC8gc2lhbWVzZSAvIGh1YW5nem9uZ3pp77yJCiAgICBzdGF0aWMgZnVuYyBicmVlZEZvckN1cnJlbnRTZXR0aW5ncygpIC0+IFN0cmluZz8gewogICAgICAgIGd1YXJkIGxldCBpZCA9IENhdFNldHRpbmdzLnNoYXJlZC5jdXN0b21QZXRJRCBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgcmV0dXJuIGJyZWVkKGZvcjogaWQpCiAgICB9CgogICAgc3RhdGljIGZ1bmMgYnJlZWQoZm9yIHBldElEOiBTdHJpbmcpIC0+IFN0cmluZz8gewogICAgICAgIHN3aXRjaCBwZXRJRCB7CiAgICAgICAgY2FzZSAib3JpZ2luYWwtYmxhY2siOiByZXR1cm4gImJsYWNrIgogICAgICAgIGNhc2UgIm9yaWdpbmFsLXNpYW1lc2UiOiByZXR1cm4gInNpYW1lc2UiCiAgICAgICAgY2FzZSAib3JpZ2luYWwtaHVhbmd6b25nemkiOiByZXR1cm4gImh1YW5nem9uZ3ppIgogICAgICAgIGRlZmF1bHQ6IHJldHVybiBuaWwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOW4p+WcqCAzNjB4MzIwIOmAu+i+keeUu+W4g+S4reeahOe7mOWItuefqeW9ogogICAgZnVuYyBkZXN0aW5hdGlvblJlY3QoKSAtPiBDR1JlY3QgewogICAgICAgIGxldCBjYW52YXMgPSBDYXRQaHlzaWNzLmNhbnZhc1NpemUKICAgICAgICBsZXQgc3ggPSBjYW52YXMud2lkdGggLyBzb3VyY2VTaXplLndpZHRoCiAgICAgICAgbGV0IHN5ID0gY2FudmFzLmhlaWdodCAvIHNvdXJjZVNpemUuaGVpZ2h0CiAgICAgICAgcmV0dXJuIENHUmVjdCh4OiBjcm9wLm1pblggKiBzeCwgeTogY3JvcC5taW5ZICogc3ksCiAgICAgICAgICAgICAgICAgICAgICB3aWR0aDogY3JvcC53aWR0aCAqIHN4LCBoZWlnaHQ6IGNyb3AuaGVpZ2h0ICogc3kpCiAgICB9CgogICAgLy8vIOW+queOr+aSreaUvuW4uOmpu+W4pwogICAgZnVuYyBkcmF3KGJyZWVkOiBTdHJpbmcsIGluIGN0eDogQ0dDb250ZXh0LCBub3c6IENGVGltZUludGVydmFsID0gQ0FDdXJyZW50TWVkaWFUaW1lKCkpIHsKICAgICAgICBsZXQgaW5kZXggPSBJbnQobm93ICogQ0dGbG9hdChmcHMpKSAlIGZyYW1lQ291bnQKICAgICAgICBndWFyZCBsZXQgaW1hZ2UgPSBpbWFnZShicmVlZDogYnJlZWQsIGluZGV4OiBpbmRleCkgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGV0IHJlY3QgPSBkZXN0aW5hdGlvblJlY3QoKQoKICAgICAgICBjdHguc2F2ZUdTdGF0ZSgpCiAgICAgICAgY3R4LnNldEFsbG93c0FudGlhbGlhc2luZyh0cnVlKQogICAgICAgIGN0eC5zZXRTaG91bGRBbnRpYWxpYXModHJ1ZSkKICAgICAgICBjdHguaW50ZXJwb2xhdGlvblF1YWxpdHkgPSAuaGlnaAogICAgICAgIC8vIENHSW1hZ2Ug5bem5LiL5Y6f54K577yb5a6/5Li7IE5TVmlldyDmmK8gZmxpcHBlZCDlnZDmoIfns7sKICAgICAgICBjdHgudHJhbnNsYXRlQnkoeDogMCwgeTogcmVjdC5taW5ZICsgcmVjdC5tYXhZKQogICAgICAgIGN0eC5zY2FsZUJ5KHg6IDEsIHk6IC0xKQogICAgICAgIGN0eC5kcmF3KGltYWdlLCBpbjogcmVjdCkKICAgICAgICBjdHgucmVzdG9yZUdTdGF0ZSgpCiAgICB9CgogICAgLy8vIOiuvue9rumdouadv+e8qeeVpeWbvueUqOeahOS4gOW8oOmdmeatouW4pwogICAgZnVuYyBzdGlsbChicmVlZDogU3RyaW5nKSAtPiBDR0ltYWdlPyB7IGltYWdlKGJyZWVkOiBicmVlZCwgaW5kZXg6IDMwKSB9CgogICAgcHJpdmF0ZSBmdW5jIGltYWdlKGJyZWVkOiBTdHJpbmcsIGluZGV4OiBJbnQpIC0+IENHSW1hZ2U/IHsKICAgICAgICBsZXQga2V5ID0gIlwoYnJlZWQpL1woaW5kZXgpIgogICAgICAgIGlmIGxldCBoaXQgPSBjYWNoZVtrZXldIHsgcmV0dXJuIGhpdCB9CiAgICAgICAgZ3VhcmQgbGV0IHJvb3QgPSBCdW5kbGUubWFpbi5yZXNvdXJjZVVSTD8KICAgICAgICAgICAgICAgIC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJQZXRGcmFtZXMiLCBpc0RpcmVjdG9yeTogdHJ1ZSkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIGxldCB1cmwgPSByb290LmFwcGVuZGluZ1BhdGhDb21wb25lbnQoYnJlZWQsIGlzRGlyZWN0b3J5OiB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoU3RyaW5nKGZvcm1hdDogIiUwNGQucG5nIiwgaW5kZXgpKQogICAgICAgIGd1YXJkIGxldCBzb3VyY2UgPSBDR0ltYWdlU291cmNlQ3JlYXRlV2l0aFVSTCh1cmwgYXMgQ0ZVUkwsIG5pbCksCiAgICAgICAgICAgICAgbGV0IGltYWdlID0gQ0dJbWFnZVNvdXJjZUNyZWF0ZUltYWdlQXRJbmRleChzb3VyY2UsIDAsIG5pbCkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIGlmIGNhY2hlLmNvdW50ID49IGNhY2hlTGltaXQgeyBjYWNoZS5yZW1vdmVBbGwoa2VlcGluZ0NhcGFjaXR5OiB0cnVlKSB9CiAgICAgICAgY2FjaGVba2V5XSA9IGltYWdlCiAgICAgICAgcmV0dXJuIGltYWdlCiAgICB9Cn0K
+import AppKit
+import CoreGraphics
+import QuartzCore
+
+/// 常驻画面里的「原版猫」帧播放器。
+///
+/// 帧由原版 Canvas 渲染器在浏览器里按原版姿态引擎逐帧绘制并导出，只有猫本体，
+/// 不含原版键盘鼠标。键盘鼠标仍由 CoolCat 自己的渲染器绘制。
+final class OriginalCatFramePlayer {
+    static let shared = OriginalCatFramePlayer()
+
+    private let fps = 15
+    private let frameCount = 233          // 15.5s @ 15fps，覆盖完整眨眼周期
+    private let sourceSize = CGSize(width: 564, height: 480)
+    /// 原版坐标系中猫本体的裁剪框（含尾巴与少量留白）
+    private let crop = CGRect(x: 145, y: 112, width: 215, height: 245)
+
+    private var cache: [String: CGImage] = [:]
+    private let cacheLimit = 48
+
+    /// 当前选中的是不是原版猫；返回原版品种名（black / siamese / huangzongzi）
+    static func breedForCurrentSettings() -> String? {
+        guard let id = CatSettings.shared.customPetID else { return nil }
+        return breed(for: id)
+    }
+
+    static func breed(for petID: String) -> String? {
+        switch petID {
+        case "original-black": return "black"
+        case "original-siamese": return "siamese"
+        case "original-huangzongzi": return "huangzongzi"
+        default: return nil
+        }
+    }
+
+    /// 帧在 360x320 逻辑画布中的绘制矩形
+    func destinationRect() -> CGRect {
+        let canvas = CatPhysics.canvasSize
+        let sx = canvas.width / sourceSize.width
+        let sy = canvas.height / sourceSize.height
+        return CGRect(x: crop.minX * sx, y: crop.minY * sy,
+                      width: crop.width * sx, height: crop.height * sy)
+    }
+
+    /// 循环播放常驻帧
+    func draw(breed: String, in ctx: CGContext, now: CFTimeInterval = CACurrentMediaTime()) {
+        let index = Int(now * CGFloat(fps)) % frameCount
+        guard let image = image(breed: breed, index: index) else { return }
+        let rect = destinationRect()
+
+        ctx.saveGState()
+        ctx.setAllowsAntialiasing(true)
+        ctx.setShouldAntialias(true)
+        ctx.interpolationQuality = .high
+        // CGImage 左下原点；宿主 NSView 是 flipped 坐标系
+        ctx.translateBy(x: 0, y: rect.minY + rect.maxY)
+        ctx.scaleBy(x: 1, y: -1)
+        ctx.draw(image, in: rect)
+        ctx.restoreGState()
+    }
+
+    /// 设置面板缩略图用的一张静止帧
+    func still(breed: String) -> CGImage? { image(breed: breed, index: 30) }
+
+    private func image(breed: String, index: Int) -> CGImage? {
+        let key = "\(breed)/\(index)"
+        if let hit = cache[key] { return hit }
+        guard let root = Bundle.main.resourceURL?
+                .appendingPathComponent("PetFrames", isDirectory: true) else { return nil }
+        let url = root.appendingPathComponent(breed, isDirectory: true)
+                      .appendingPathComponent(String(format: "%04d.png", index))
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let image = CGImageSourceCreateImageAtIndex(source, 0, nil) else { return nil }
+        if cache.count >= cacheLimit { cache.removeAll(keepingCapacity: true) }
+        cache[key] = image
+        return image
+    }
+}

@@ -1,1 +1,340 @@
-aW1wb3J0IEFwcEtpdAppbXBvcnQgQ29yZUdyYXBoaWNzCmltcG9ydCBRdWFydHpDb3JlCmltcG9ydCBBVkZvdW5kYXRpb24KCi8vIE1BUks6IC0g5a+55bOZ6YWN6Z+zCgovLy8g5Lik5Y+q54yr5byT6IOM5a+55bOZ5pe25pKt5pS+55qEIDMg56eS54yr5Y+r44CCCi8vLyDpn7PpopHmlL7lnKggYXBwIGJ1bmRsZSDnmoQgUmVzb3VyY2VzIOmHjO+8m+WPluS4jeWIsOaXtumdmem7mOi3s+i/h++8iOS+i+WmguWRveS7pOihjOemu+Wxj+a4suafk++8ieOAggpmaW5hbCBjbGFzcyBDYXREdWVsVm9pY2UgewogICAgc3RhdGljIGxldCBzaGFyZWQgPSBDYXREdWVsVm9pY2UoKQoKICAgIHByaXZhdGUgdmFyIHBsYXllcjogQVZBdWRpb1BsYXllcj8KICAgIHByaXZhdGUgdmFyIGxhc3RQbGF5ZWQ6IENGVGltZUludGVydmFsID0gLTFlOQogICAgcHJpdmF0ZSB2YXIgZGlkVHJ5TG9hZGluZyA9IGZhbHNlCgogICAgLy8vIOWKqOeUu+W8gOWni+WJjemihOWKoOi9ve+8jOmBv+WFjeWvueWzmemCo+S4gOWIu+aJjeivu+ebmOmAoOaIkOWNoemhvwogICAgZnVuYyBwcmVwYXJlKCkgewogICAgICAgIGd1YXJkICFkaWRUcnlMb2FkaW5nIGVsc2UgeyByZXR1cm4gfQogICAgICAgIGRpZFRyeUxvYWRpbmcgPSB0cnVlCiAgICAgICAgZ3VhcmQgbGV0IHVybCA9IEJ1bmRsZS5tYWluLnVybChmb3JSZXNvdXJjZTogIkNhdER1ZWwiLCB3aXRoRXh0ZW5zaW9uOiAid2F2IikgZWxzZSB7IHJldHVybiB9CiAgICAgICAgZ3VhcmQgbGV0IHAgPSB0cnk/IEFWQXVkaW9QbGF5ZXIoY29udGVudHNPZjogdXJsKSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBwLnZvbHVtZSA9IDAuODUKICAgICAgICBwLnByZXBhcmVUb1BsYXkoKQogICAgICAgIHBsYXllciA9IHAKICAgIH0KCiAgICBmdW5jIHBsYXkobm93OiBDRlRpbWVJbnRlcnZhbCA9IENBQ3VycmVudE1lZGlhVGltZSgpKSB7CiAgICAgICAgZ3VhcmQgQ2F0SGFuZG92ZXIuaXNFbmFibGVkLCBDYXRTZXR0aW5ncy5zaGFyZWQuaGFuZG92ZXJWb2ljZSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBwcmVwYXJlKCkKICAgICAgICBndWFyZCBsZXQgcCA9IHBsYXllciwgbm93IC0gbGFzdFBsYXllZCA+IDEuMCBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBsYXN0UGxheWVkID0gbm93CiAgICAgICAgcC5jdXJyZW50VGltZSA9IDAKICAgICAgICBwLnBsYXkoKQogICAgfQoKICAgIC8vLyDlhbPmjonphY3pn7Pml7bnq4vliLvlgZzmjonmraPlnKjmkq3nmoTov5nkuIDlo7AKICAgIGZ1bmMgc3RvcCgpIHsgcGxheWVyPy5zdG9wKCkgfQp9CgovLyBNQVJLOiAtIOWkluinguW/q+eFpwoKLy8vIOS4gOWPqueMq+eahOWujOaVtOWkluingu+8iOavm+iJsiArIOees+iJsiArIOiHquWumuS5ieeMqyBJRO+8ieOAggovLy8g5YiH5o2i5Yqo55S75pyf6Ze05LiN5pS55Yqo5YWo5bGA6K6+572u77yM5Y+q5oqK5Lik5Lu95b+r54Wn5YiG5Yir5ZaC57uZ5riy5p+T5Zmo77yM5pKt5a6M5omN5o+Q5Lqk44CCCnN0cnVjdCBDYXRMb29rOiBFcXVhdGFibGUgewogICAgdmFyIGNvYXQ6IENhdENvYXRUaGVtZQogICAgdmFyIGV5ZTogRXllQ29sb3JUaGVtZQogICAgdmFyIHBldElEOiBTdHJpbmc/CgogICAgc3RhdGljIHZhciBjdXJyZW50OiBDYXRMb29rIHsKICAgICAgICBDYXRMb29rKGNvYXQ6IENhdFNldHRpbmdzLnNoYXJlZC5jb2F0VGhlbWUsCiAgICAgICAgICAgICAgICBleWU6IENhdFNldHRpbmdzLnNoYXJlZC5leWVUaGVtZSwKICAgICAgICAgICAgICAgIHBldElEOiBQZXRMaWJyYXJ5LnNoYXJlZC5hY3RpdmU/LmlkKQogICAgfQoKICAgIHN0YXRpYyBmdW5jIGxvb2soZm9yIG9wdGlvbjogQ29hdE9wdGlvbikgLT4gQ2F0TG9vayB7CiAgICAgICAgc3dpdGNoIG9wdGlvbiB7CiAgICAgICAgY2FzZSAuY2xhc3NpYyhsZXQgY29hdCk6CiAgICAgICAgICAgIHJldHVybiBDYXRMb29rKGNvYXQ6IGNvYXQsIGV5ZTogY29hdC5zaWduYXR1cmVFeWUsIHBldElEOiBuaWwpCiAgICAgICAgY2FzZSAucGV0KGxldCBpZCk6CiAgICAgICAgICAgIGd1YXJkIGxldCBwZXQgPSBQZXRMaWJyYXJ5LnNoYXJlZC5wZXQoaWQ6IGlkKSBlbHNlIHsgcmV0dXJuIC5jdXJyZW50IH0KICAgICAgICAgICAgLy8g6Ieq5a6a5LmJ54yr55qE556z6Imy55SxIFBldFNwZWMg5Yaz5a6a77yMZXllVGhlbWUg5Y+q5piv5Zue6YCA5YC8CiAgICAgICAgICAgIHJldHVybiBDYXRMb29rKGNvYXQ6IHBldC5zdHlsZS5iYXNlQ29hdCwgZXllOiBDYXRTZXR0aW5ncy5zaGFyZWQuZXllVGhlbWUsIHBldElEOiBpZCkKICAgICAgICB9CiAgICB9CgogICAgLy8vIOe7j+WFuOm7keeMq++8muWFpeWcuuayv+eUqOWOn+eJiOS+p+i6q+W4p++8jOiQveW6p+WQjuWIh+WbniBDb29sQ2F0IOiHquW3seeahOW+heacuuW9ouixoQogICAgdmFyIGlzQ2xhc3NpY0JsYWNrOiBCb29sIHsKICAgICAgICBndWFyZCBwZXRJRCA9PSBuaWwgZWxzZSB7IHJldHVybiBmYWxzZSB9CiAgICAgICAgaWYgY2FzZSAuY2xhc3NpY0JsYWNrID0gY29hdCB7IHJldHVybiB0cnVlIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICAvLy8g5oqK6L+Z5Lu95aSW6KeC5YaZ6L+b5YWo5bGA6K6+572u77yI5Y+q5Zyo5Yqo55S757uT5p2f5pe26LCD55So5LiA5qyh77yJCiAgICBmdW5jIGFwcGx5KCkgewogICAgICAgIGxldCBzZXR0aW5ncyA9IENhdFNldHRpbmdzLnNoYXJlZAogICAgICAgIHNldHRpbmdzLmN1c3RvbVBldElEID0gcGV0SUQKICAgICAgICBzZXR0aW5ncy5jb2F0VGhlbWUgPSBjb2F0CiAgICAgICAgc2V0dGluZ3MuZXllVGhlbWUgPSBleWUKICAgIH0KfQoKLy8gTUFSSzogLSDml7bpl7Tnur8KCi8vLyDkuZ3mrrXlvI/jgIznm7jpgYcg4oaSIOWvueWzmSDihpIg5Lqk5o6l44CN57yW5o6S44CC5pWw5YC86ZuG5Lit5Zyo6L+Z6YeM77yM5pa55L6/5pW05L2T5o+Q6YCf5oiW57yp55+t44CCCi8vLyDljZXkvY3vvJrnp5LjgIIKcHJpdmF0ZSBlbnVtIEJlYXQgewogICAgc3RhdGljIGxldCBhcHByb2FjaEVuZDogQ0dGbG9hdCA9IDEuNTUgICAvLyDmlrDnjKvotbDliLDml6fnjKvpnaLliY0KICAgIHN0YXRpYyBsZXQgYnJhY2VFbmQ6IENHRmxvYXQgPSAyLjQyICAgICAgLy8g5Y+M5Y+M5byT6IOM5Y6L5L2O77yM5a+55bOZ5byA5aeL77yI6YWN6Z+z5LuO6L+Z6YeM6LW377yJCiAgICBzdGF0aWMgbGV0IGR1ZWxFbmQ6IENHRmxvYXQgPSA1LjQyICAgICAgIC8vIOW8k+iDjOeCuOavm+WvueWzmQogICAgc3RhdGljIGxldCB0dXJuRW5kOiBDR0Zsb2F0ID0gNi4wMCAgICAgICAvLyDml6fnjKvovazouqsKICAgIHN0YXRpYyBsZXQgZXhpdEVuZDogQ0dGbG9hdCA9IDcuOTIgICAgICAgLy8g5pen54yr56a75Zy6CiAgICBzdGF0aWMgbGV0IHdhdGNoRW5kOiBDR0Zsb2F0ID0gOC4xNSAgICAgIC8vIOaWsOeMq+ebrumAgQogICAgc3RhdGljIGxldCB3YWxrRW5kOiBDR0Zsb2F0ID0gOS4yNSAgICAgICAvLyDmlrDnjKvotbDlkJHluqfkvY0KICAgIHN0YXRpYyBsZXQgc2l0RW5kOiBDR0Zsb2F0ID0gMTAuMjAgICAgICAgLy8g5Z2Q5LiLCiAgICBzdGF0aWMgbGV0IHRvdGFsOiBDR0Zsb2F0ID0gMTAuNTggICAgICAgIC8vIOaUtuWwvu+8jOS6pOWbnuS4u+eUu+mdogp9Cgpwcml2YXRlIGZ1bmMgY2xhbXAwMShfIHY6IENHRmxvYXQpIC0+IENHRmxvYXQgeyBtaW4oMSwgbWF4KDAsIHYpKSB9CnByaXZhdGUgZnVuYyBzbW9vdGgoXyB2OiBDR0Zsb2F0KSAtPiBDR0Zsb2F0IHsgdiAqIHYgKiAoMyAtIDIgKiB2KSB9CnByaXZhdGUgZnVuYyByYW1wKF8gdDogQ0dGbG9hdCwgXyBhOiBDR0Zsb2F0LCBfIGI6IENHRmxvYXQpIC0+IENHRmxvYXQgewogICAgc21vb3RoKGNsYW1wMDEoKHQgLSBhKSAvIChiIC0gYSkpKQp9CnByaXZhdGUgZnVuYyBsaW5lYXIoXyB0OiBDR0Zsb2F0LCBfIGE6IENHRmxvYXQsIF8gYjogQ0dGbG9hdCkgLT4gQ0dGbG9hdCB7CiAgICBjbGFtcDAxKCh0IC0gYSkgLyAoYiAtIGEpKQp9CnByaXZhdGUgZnVuYyBtaXgoXyBhOiBDR0Zsb2F0LCBfIGI6IENHRmxvYXQsIF8gazogQ0dGbG9hdCkgLT4gQ0dGbG9hdCB7IGEgKyAoYiAtIGEpICogayB9CgovLyBNQVJLOiAtIOW4p+aVsOaNrgoKc3RydWN0IEhhbmRvdmVyQ2F0IHsKICAgIHZhciBsb29rOiBDYXRMb29rCiAgICAvLy8g6ISa5bqV5Lit54K55Zyo5Li755S75biD77yIMzYweDMyMO+8iemHjOeahOS9jee9rgogICAgdmFyIHg6IENHRmxvYXQKICAgIHZhciB5OiBDR0Zsb2F0CiAgICAvLy8gMSA9IOacneWPs++8jC0xID0g5pyd5bemCiAgICB2YXIgZmFjaW5nOiBDR0Zsb2F0CiAgICB2YXIgcG9zZTogUm9hbVBvc2UKICAgIHZhciBwaGFzZTogQ0dGbG9hdAogICAgdmFyIGFscGhhOiBDR0Zsb2F0CiAgICB2YXIgc2NhbGU6IENHRmxvYXQKICAgIC8vLyDlvJPog4zngrjmr5vnqIvluqYgMC4uLjHvvIjlr7nls5nml7bvvIkKICAgIHZhciBhcmNoOiBDR0Zsb2F0Cn0KCmV4dGVuc2lvbiBDYXRMb29rIHsKICAgIC8vLyDkuqTmjqXliqjnlLvnlKjnmoTljp/niYjpo47moLzphY3oibIga2V544CCCiAgICAvLy8g5omA5pyJ5YaF572u54yr6YO95oyJ5Y6f54mI5riy5p+T5Zmo55qE55S76aOO54OY54SZ5LqG5a+55bqU6YWN6Imy77yM6L+H5Zy66YeM5LiA5b6L5L2/55So6L+Z5aWX5b2i6LGh44CCCiAgICB2YXIgaGFuZG92ZXJCcmVlZDogU3RyaW5nIHsKICAgICAgICBpZiBsZXQgaWQgPSBwZXRJRCB7IHJldHVybiBpZCB9CiAgICAgICAgc3dpdGNoIGNvYXQgewogICAgICAgIGNhc2UgLmNsYXNzaWNCbGFjazogcmV0dXJuICJvcmlnaW5hbC1ibGFjayIKICAgICAgICBjYXNlIC5zaWFtZXNlOiByZXR1cm4gImNsYXNzaWMtc2lhbWVzZSIKICAgICAgICBjYXNlIC5zaG9ydGhhaXI6IHJldHVybiAiY2xhc3NpYy1zaG9ydGhhaXIiCiAgICAgICAgY2FzZSAub3JhbmdlV2hpdGU6IHJldHVybiAiY2xhc3NpYy1vcmFuZ2V3aGl0ZSIKICAgICAgICB9CiAgICB9Cn0KCnN0cnVjdCBIYW5kb3ZlckZyYW1lIHsKICAgIC8vLyDkuqTmjqXliqjnlLvlt7Lmkq3mlL7nmoTml7bpl7TvvIjmr6vnp5LvvInvvIzkuqTnu5nljp/niYjml7bpl7TovbTnlJ/miJDluKcKICAgIHZhciBlbGFwc2VkOiBDR0Zsb2F0CiAgICAvLy8g5pen54yr77yb56a75Zy65ZCO5Li6IG5pbAogICAgdmFyIHJlc2lkZW50OiBIYW5kb3ZlckNhdD8KICAgIC8vLyDmlrDnjKsKICAgIHZhciB2aXNpdG9yOiBIYW5kb3ZlckNhdAogICAgdmFyIGNsaXBNaW5YOiBDR0Zsb2F0CiAgICB2YXIgY2xpcE1heFg6IENHRmxvYXQKfQoKLy8gTUFSSzogLSDnirbmgIHmnLoKCmZpbmFsIGNsYXNzIENhdEhhbmRvdmVyIHsKICAgIHN0YXRpYyBsZXQgc2hhcmVkID0gQ2F0SGFuZG92ZXIoKQoKICAgIC8vLyDmgLvlvIDlhbPvvJrlhbPmjonlkI7miYDmnInliIfmjaLlm57liLDjgIzngrnkuobnq4vliLvmjaLjgI3nmoTljp/ooYzkuLoKICAgIHN0YXRpYyB2YXIgaXNFbmFibGVkID0gdHJ1ZQoKICAgIHByaXZhdGUgdmFyIGZyb206IENhdExvb2s/CiAgICBwcml2YXRlIHZhciB0bzogQ2F0TG9vaz8KICAgIHByaXZhdGUgdmFyIHN0YXJ0OiBDRlRpbWVJbnRlcnZhbD8KICAgIHByaXZhdGUgdmFyIHF1ZXVlZDogQ29hdE9wdGlvbj8KICAgIHByaXZhdGUgdmFyIGR1ZWxQbGF5ZWQgPSBmYWxzZQoKICAgIC8vLyDlt7LpgInkuK3kvYbov5jmsqHnlJ/mlYjnmoTlpJbop4LvvIzorqnorr7nva7pnaLmnb/nmoTnvKnnlaXlm77nq4vliLvpq5jkuq4KICAgIHByaXZhdGUoc2V0KSB2YXIgdGFyZ2V0T3B0aW9uOiBDb2F0T3B0aW9uPwoKICAgIHZhciBpc1BsYXlpbmc6IEJvb2wgeyBzdGFydCAhPSBuaWwgfQoKICAgIC8vLyDor7fmsYLmjaLnjKvjgILov5Tlm54gdHJ1ZSDooajnpLrliqjnlLvlt7LmjqXnrqHvvIzosIPnlKjmlrnkuI3opoHlho3nm7TmjqXmlLnlhajlsYDorr7nva7jgIIKICAgIEBkaXNjYXJkYWJsZVJlc3VsdAogICAgZnVuYyByZXF1ZXN0KF8gb3B0aW9uOiBDb2F0T3B0aW9uLCBub3c6IENGVGltZUludGVydmFsID0gQ0FDdXJyZW50TWVkaWFUaW1lKCkpIC0+IEJvb2wgewogICAgICAgIGd1YXJkIFNlbGYuaXNFbmFibGVkIGVsc2UgeyByZXR1cm4gZmFsc2UgfQogICAgICAgIGxldCB0YXJnZXQgPSBDYXRMb29rLmxvb2soZm9yOiBvcHRpb24pCiAgICAgICAgaWYgIWlzUGxheWluZyAmJiB0YXJnZXQgPT0gQ2F0TG9vay5jdXJyZW50IHsgcmV0dXJuIGZhbHNlIH0KCiAgICAgICAgdGFyZ2V0T3B0aW9uID0gb3B0aW9uCiAgICAgICAgaWYgaXNQbGF5aW5nIHsKICAgICAgICAgICAgLy8g5pKt5pS+5Lit5Y+I54K55LqG5LiA5Y+q77ya5o6S5Yiw6Zif5bC+77yM5pKt5a6M5o6l552A5p2l5LiA5q6177yM5LiN5omT5pat5b2T5YmN5Yqo55S7CiAgICAgICAgICAgIHF1ZXVlZCA9IG9wdGlvbgogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KICAgICAgICBmcm9tID0gQ2F0TG9vay5jdXJyZW50CiAgICAgICAgdG8gPSB0YXJnZXQKICAgICAgICBzdGFydCA9IG5vdwogICAgICAgIGR1ZWxQbGF5ZWQgPSBmYWxzZQogICAgICAgIENhdER1ZWxWb2ljZS5zaGFyZWQucHJlcGFyZSgpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICAvLy8g5q+P5bin6LCD55So5LiA5qyh44CC6L+U5Zue5Yqo55S75bin77yb6L+U5ZueIG5pbCDooajnpLrlt7Lnu5PmnZ/vvIjlpJbop4LmraTml7bmiY3nnJ/mraPmj5DkuqTvvInjgIIKICAgIGZ1bmMgdGljayhub3c6IENGVGltZUludGVydmFsID0gQ0FDdXJyZW50TWVkaWFUaW1lKCkpIC0+IEhhbmRvdmVyRnJhbWU/IHsKICAgICAgICBndWFyZCBsZXQgYmVnaW4gPSBzdGFydCwgbGV0IG9sZCA9IGZyb20sIGxldCBuZXcgPSB0byBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgbGV0IHQgPSBDR0Zsb2F0KG5vdyAtIGJlZ2luKQogICAgICAgIGlmIHQgPj0gQmVhdC50b3RhbCB7CiAgICAgICAgICAgIGZpbmlzaChub3c6IG5vdykKICAgICAgICAgICAgcmV0dXJuIG5pbAogICAgICAgIH0KICAgICAgICAvLyDlr7nls5nlvIDlp4vvvIgyLjQyc++8ieWPq+S4gOWjsO+8m+mFjemfsyAzIOenku+8jOato+WlveimhuebluWIsCA1LjQycyDlr7nls5nnu5PmnZ8KICAgICAgICBpZiAhZHVlbFBsYXllZCAmJiB0ID49IEJlYXQuYnJhY2VFbmQgewogICAgICAgICAgICBkdWVsUGxheWVkID0gdHJ1ZQogICAgICAgICAgICBDYXREdWVsVm9pY2Uuc2hhcmVkLnBsYXkobm93OiBub3cpCiAgICAgICAgfQogICAgICAgIHJldHVybiBmcmFtZShhdDogdCwgZnJvbTogb2xkLCB0bzogbmV3KQogICAgfQoKICAgIHByaXZhdGUgZnVuYyBmaW5pc2gobm93OiBDRlRpbWVJbnRlcnZhbCkgewogICAgICAgIGxldCBjb21taXR0ZWQgPSB0bwogICAgICAgIGxldCBuZXh0ID0gcXVldWVkCiAgICAgICAgY29tbWl0dGVkPy5hcHBseSgpCiAgICAgICAgZnJvbSA9IG5pbAogICAgICAgIHRvID0gbmlsCiAgICAgICAgc3RhcnQgPSBuaWwKICAgICAgICBxdWV1ZWQgPSBuaWwKICAgICAgICB0YXJnZXRPcHRpb24gPSBuaWwKICAgICAgICBkdWVsUGxheWVkID0gZmFsc2UKICAgICAgICBpZiBsZXQgb3B0aW9uID0gbmV4dCB7IF8gPSByZXF1ZXN0KG9wdGlvbiwgbm93OiBub3cpIH0KICAgIH0KCiAgICAvLy8g5oqK5pe26Ze06L205o2i566X5oiQ5Lik5Y+q5L6n6Lqr54yr55qE5L2N5ae/CiAgICBwcml2YXRlIGZ1bmMgZnJhbWUoYXQgdDogQ0dGbG9hdCwgZnJvbSBvbGQ6IENhdExvb2ssIHRvIG5ldzogQ2F0TG9vaykgLT4gSGFuZG92ZXJGcmFtZSB7CiAgICAgICAgbGV0IGFwcHJvYWNoID0gcmFtcCh0LCAwLCBCZWF0LmFwcHJvYWNoRW5kKQogICAgICAgIGxldCBicmFjZSA9IHJhbXAodCwgQmVhdC5hcHByb2FjaEVuZCwgQmVhdC5icmFjZUVuZCkKICAgICAgICBsZXQgZHVlbCA9IGxpbmVhcih0LCBCZWF0LmJyYWNlRW5kLCBCZWF0LmR1ZWxFbmQpCiAgICAgICAgbGV0IHR1cm4gPSByYW1wKHQsIEJlYXQuZHVlbEVuZCwgQmVhdC50dXJuRW5kKQogICAgICAgIGxldCBleGl0ID0gcmFtcCh0LCBCZWF0LnR1cm5FbmQsIEJlYXQuZXhpdEVuZCkKICAgICAgICBsZXQgd2FsayA9IHJhbXAodCwgQmVhdC53YXRjaEVuZCwgQmVhdC53YWxrRW5kKQogICAgICAgIGxldCBzaXQgPSByYW1wKHQsIEJlYXQud2Fsa0VuZCwgQmVhdC5zaXRFbmQpCgogICAgICAgIGxldCBncm91bmRZID0gQ2F0UGh5c2ljcy5zZWF0QW5jaG9yLnkgICAgICAgICAgICAvLyAyMjYKICAgICAgICBsZXQgc3RhZ2VXID0gQ2F0UGh5c2ljcy5jYW52YXNTaXplLndpZHRoICAgICAgICAgIC8vIDM2MAogICAgICAgIGxldCBzdHJpZGUgPSB0ICogOQoKICAgICAgICAvLyDmlrDnjKvvvJrku47nlLvpnaLlt6blpJbotbDov5sg4oaSIOWBnOWcqOaXp+eMq+Wvuemdou+8iOm8u+WwluWvuem8u+Wwlu+8ieKGkiDotbDliLDluqfkvY0KICAgICAgICBsZXQgdmlzaXRvclggPSBtaXgobWl4KC03MiwgMTc2LCBhcHByb2FjaCksIENhdFBoeXNpY3Muc2VhdEFuY2hvci54LCB3YWxrKQogICAgICAgICAgICAgICAgICAgICArIHNpbihkdWVsICogLnBpICogNikgKiAyLjYgKiAoMSAtIHdhbGspCiAgICAgICAgbGV0IHZpc2l0b3JQb3NlOiBSb2FtUG9zZSA9IHNpdCA+IDAuMjUgPyAuc2l0CiAgICAgICAgICAgIDogKHdhbGsgPiAwLjAyID8gLndhbGsgOiAoYnJhY2UgPiAwLjE1ID8gLmNyb3VjaCA6IC53YWxrKSkKICAgICAgICBsZXQgdmlzaXRvciA9IEhhbmRvdmVyQ2F0KAogICAgICAgICAgICBsb29rOiBuZXcsIHg6IHZpc2l0b3JYLCB5OiBncm91bmRZLAogICAgICAgICAgICBmYWNpbmc6IDEsIHBvc2U6IHZpc2l0b3JQb3NlLCBwaGFzZTogc3RyaWRlLAogICAgICAgICAgICBhbHBoYTogbWluKDEsIHQgLyAwLjM1KSwgc2NhbGU6IDAuOTUsCiAgICAgICAgICAgIGFyY2g6IGJyYWNlICogKDEgLSB3YWxrKQogICAgICAgICkKCiAgICAgICAgLy8g5pen54yr77ya5Y6f5Zyw6L+O5a6iIOKGkiDovazouqsg4oaSIOW8k+edgOiDjOWQkeWPs+i1sOWHuueUu+mdogogICAgICAgIGxldCByZXNpZGVudFggPSBtaXgoMjg2LCA0MzAsIGV4aXQpCiAgICAgICAgdmFyIHJlc2lkZW50OiBIYW5kb3ZlckNhdD8gPSBuaWwKICAgICAgICBpZiB0IDwgQmVhdC5leGl0RW5kIHsKICAgICAgICAgICAgcmVzaWRlbnQgPSBIYW5kb3ZlckNhdCgKICAgICAgICAgICAgICAgIGxvb2s6IG9sZCwgeDogcmVzaWRlbnRYLCB5OiBncm91bmRZLAogICAgICAgICAgICAgICAgZmFjaW5nOiB0dXJuID4gMC41ID8gMSA6IC0xLAogICAgICAgICAgICAgICAgcG9zZTogZXhpdCA+IDAuMDIgPyAud2FsayA6IChicmFjZSA+IDAuMTUgPyAuY3JvdWNoIDogLnN0YW5kKSwKICAgICAgICAgICAgICAgIHBoYXNlOiBzdHJpZGUgKyAucGksCiAgICAgICAgICAgICAgICBhbHBoYTogMSAtIHJhbXAodCwgQmVhdC5leGl0RW5kIC0gMC40NSwgQmVhdC5leGl0RW5kKSwKICAgICAgICAgICAgICAgIHNjYWxlOiAwLjk1LAogICAgICAgICAgICAgICAgYXJjaDogYnJhY2UKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIEhhbmRvdmVyRnJhbWUoZWxhcHNlZDogdCAqIDEwMDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzaWRlbnQ6IHJlc2lkZW50LCB2aXNpdG9yOiB2aXNpdG9yLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsaXBNaW5YOiAwLCBjbGlwTWF4WDogc3RhZ2VXKQogICAgfQp9CgovLyBNQVJLOiAtIOe7mOWItgoKZXh0ZW5zaW9uIENhdEhhbmRvdmVyIHsKICAgIC8vLyDnlLvkuIDluKfvvJrlhYjlgJ/kuLvmuLLmn5PlmajnlLvjgIzluqfkvY3nqbrnnYDjgI3nmoTog4zmma/vvIjplK7nm5jjgIHpvKDmoIfvvInvvIzlho3lj6DkuKTlj6rkvqfouqvnjKvjgIIKICAgIC8vLyDov4flnLrkuLvkvZPnlKjljp/niYjpgJDluKfng5jnhJnvvJvnu4/lhbjpu5HnjKvlnKjokL3luqfpmLbmrrXmjInljp/niYjml7bpl7Tnur/mt6HlhaXoh6rlt7HnmoTlvoXmnLrlvaLosaHjgIIKICAgIHN0YXRpYyBmdW5jIGRyYXcoZnJhbWU6IEhhbmRvdmVyRnJhbWUsIGluIGN0eDogQ0dDb250ZXh0LAogICAgICAgICAgICAgICAgICAgICBwaHlzaWNzOiBDYXRQaHlzaWNzLCBub3c6IENGVGltZUludGVydmFsKSB7CiAgICAgICAgbGV0IHNhdmVkQXdheSA9IHBoeXNpY3MuY2F0QXdheQogICAgICAgIHBoeXNpY3MuY2F0QXdheSA9IHRydWUKICAgICAgICBDYXRSZW5kZXJlci5kcmF3KGluOiBjdHgsIHBoeXNpY3M6IHBoeXNpY3MsIHNob3dQZXJtaXNzaW9uUGlsbDogZmFsc2UsIGZvcmNlSG9zdENhdDogdHJ1ZSkKICAgICAgICBwaHlzaWNzLmNhdEF3YXkgPSBzYXZlZEF3YXkKCiAgICAgICAgY3R4LnNhdmVHU3RhdGUoKQogICAgICAgIGN0eC5zZXRBbGxvd3NBbnRpYWxpYXNpbmcodHJ1ZSkKICAgICAgICBjdHguc2V0U2hvdWxkQW50aWFsaWFzKHRydWUpCiAgICAgICAgY3R4LmNsaXAodG86IENHUmVjdCh4OiBmcmFtZS5jbGlwTWluWCwgeTogMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpZHRoOiBmcmFtZS5jbGlwTWF4WCAtIGZyYW1lLmNsaXBNaW5YLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaGVpZ2h0OiBDYXRQaHlzaWNzLmNhbnZhc1NpemUuaGVpZ2h0KSkKICAgICAgICBpZiBsZXQgb2xkID0gZnJhbWUucmVzaWRlbnQgewogICAgICAgICAgICBkcmF3Q2F0KG9sZCwgcm9sZTogInJlc2lkZW50IiwgZWxhcHNlZDogZnJhbWUuZWxhcHNlZCwgaW46IGN0eCwKICAgICAgICAgICAgICAgICAgICBub3c6IG5vdywgcGh5c2ljczogcGh5c2ljcykKICAgICAgICB9CiAgICAgICAgZHJhd0NhdChmcmFtZS52aXNpdG9yLCByb2xlOiAidmlzaXRvciIsIGVsYXBzZWQ6IGZyYW1lLmVsYXBzZWQsIGluOiBjdHgsCiAgICAgICAgICAgICAgICBub3c6IG5vdywgcGh5c2ljczogcGh5c2ljcykKICAgICAgICBjdHgucmVzdG9yZUdTdGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBkcmF3Q2F0KF8gY2F0OiBIYW5kb3ZlckNhdCwgcm9sZTogU3RyaW5nLCBlbGFwc2VkOiBDR0Zsb2F0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGluIGN0eDogQ0dDb250ZXh0LCBub3c6IENGVGltZUludGVydmFsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBoeXNpY3M6IENhdFBoeXNpY3MpIHsKICAgICAgICAvLyDnu4/lhbjpu5HnjKvvvJrlhaXlnLov5a+55bOZL+i1sOWKqOeUqOWOn+eJiOS+p+i6q+W4p++8m+iQveW6p+mYtuauteaMieWOn+eJiCBzdGFuZCDmm7Lnur8KICAgICAgICAvLyDmt6Hlh7rkvqfouqvjgIHmt6HlhaUgQ29vbENhdCDoh6rlt7HnmoTnu4/lhbjpu5HnjKvlvoXmnLrlvaLosaHvvIznu4boioLkuI7luLjpqbvnlLvpnaLlrozlhajkuIDoh7TjgIIKICAgICAgICBpZiByb2xlID09ICJ2aXNpdG9yIiwgY2F0Lmxvb2suaXNDbGFzc2ljQmxhY2sgewogICAgICAgICAgICBkcmF3Q2xhc3NpY0JsYWNrVmlzaXRvcihjYXQsIGVsYXBzZWQ6IGVsYXBzZWQsIGluOiBjdHgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5vdzogbm93LCBwaHlzaWNzOiBwaHlzaWNzKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgSGFuZG92ZXJGcmFtZVBsYXllci5zaGFyZWQuZHJhdyhicmVlZDogY2F0Lmxvb2suaGFuZG92ZXJCcmVlZCwgcm9sZTogcm9sZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsYXBzZWRNczogZWxhcHNlZCwgaW46IGN0eCkKICAgIH0KCiAgICAvLy8g5Y6f54mI5pe26Ze057q/6YeMIHN0YW5kIOS7jiA5NTMwbXMg5byA5aeL6KGw5YeP77yM5YiwIDEwMjAwbXMg5b2S6Zu25bm255Sx5q2j6Z2i5b6F5py65ae/5oCB5o6l566h44CCCiAgICAvLy8g6L+Z6YeM5rK/55So5ZCM5LiA5p2h5puy57q/77yM5Y+q5oqK44CM5q2j6Z2i5b6F5py644CN5o2i5oiQIENvb2xDYXQg57uP5YW46buR54yr6Ieq5bex55qE5riy5p+T57uT5p6c44CCCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGRyYXdDbGFzc2ljQmxhY2tWaXNpdG9yKF8gY2F0OiBIYW5kb3ZlckNhdCwgZWxhcHNlZDogQ0dGbG9hdCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW4gY3R4OiBDR0NvbnRleHQsIG5vdzogQ0ZUaW1lSW50ZXJ2YWwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBoeXNpY3M6IENhdFBoeXNpY3MpIHsKICAgICAgICBsZXQgc3RhbmQgPSAxIC0gc21vb3RoKGNsYW1wMDEoKGVsYXBzZWQgLSA5NTMwKSAvICgxMDIwMCAtIDk1MzApKSkKICAgICAgICBsZXQgZnJvbnRBbHBoYSA9IDEgLSBzdGFuZAoKICAgICAgICBpZiBmcm9udEFscGhhID4gMC4wMDEgewogICAgICAgICAgICBsZXQgc2V0dGluZ3MgPSBDYXRTZXR0aW5ncy5zaGFyZWQKICAgICAgICAgICAgbGV0IHNhdmVkID0gKHNldHRpbmdzLmNvYXRUaGVtZSwgc2V0dGluZ3MuZXllVGhlbWUsIHNldHRpbmdzLmN1c3RvbVBldElEKQogICAgICAgICAgICBkZWZlciB7IChzZXR0aW5ncy5jb2F0VGhlbWUsIHNldHRpbmdzLmV5ZVRoZW1lLCBzZXR0aW5ncy5jdXN0b21QZXRJRCkgPSBzYXZlZCB9CiAgICAgICAgICAgIGNhdC5sb29rLmFwcGx5KCkKCiAgICAgICAgICAgIGxldCBzYXZlZEF3YXkgPSBwaHlzaWNzLmNhdEF3YXkKICAgICAgICAgICAgcGh5c2ljcy5jYXRBd2F5ID0gZmFsc2UKICAgICAgICAgICAgY3R4LnNhdmVHU3RhdGUoKQogICAgICAgICAgICBjdHguc2V0QWxwaGEoZnJvbnRBbHBoYSkKICAgICAgICAgICAgQ2F0UmVuZGVyZXIuZHJhdyhpbjogY3R4LCBwaHlzaWNzOiBwaHlzaWNzLCBzaG93UGVybWlzc2lvblBpbGw6IGZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvcmNlSG9zdENhdDogdHJ1ZSkKICAgICAgICAgICAgY3R4LnJlc3RvcmVHU3RhdGUoKQogICAgICAgICAgICBwaHlzaWNzLmNhdEF3YXkgPSBzYXZlZEF3YXkKICAgICAgICB9CgogICAgICAgIGlmIHN0YW5kID4gMC4wMDEsIGVsYXBzZWQgPCAxMDIwMCB7CiAgICAgICAgICAgIGN0eC5zYXZlR1N0YXRlKCkKICAgICAgICAgICAgY3R4LnNldEFscGhhKHN0YW5kKQogICAgICAgICAgICBIYW5kb3ZlckZyYW1lUGxheWVyLnNoYXJlZC5kcmF3KGJyZWVkOiBjYXQubG9vay5oYW5kb3ZlckJyZWVkLCByb2xlOiAidmlzaXRvciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxhcHNlZE1zOiBlbGFwc2VkLCBpbjogY3R4KQogICAgICAgICAgICBjdHgucmVzdG9yZUdTdGF0ZSgpCiAgICAgICAgfQogICAgfQp9Cg==
+import AppKit
+import CoreGraphics
+import QuartzCore
+import AVFoundation
+
+// MARK: - 对峙配音
+
+/// 两只猫弓背对峙时播放的 3 秒猫叫。
+/// 音频放在 app bundle 的 Resources 里；取不到时静默跳过（例如命令行离屏渲染）。
+final class CatDuelVoice {
+    static let shared = CatDuelVoice()
+
+    private var player: AVAudioPlayer?
+    private var lastPlayed: CFTimeInterval = -1e9
+    private var didTryLoading = false
+
+    /// 动画开始前预加载，避免对峙那一刻才读盘造成卡顿
+    func prepare() {
+        guard !didTryLoading else { return }
+        didTryLoading = true
+        guard let url = Bundle.main.url(forResource: "CatDuel", withExtension: "wav") else { return }
+        guard let p = try? AVAudioPlayer(contentsOf: url) else { return }
+        p.volume = 0.85
+        p.prepareToPlay()
+        player = p
+    }
+
+    func play(now: CFTimeInterval = CACurrentMediaTime()) {
+        guard CatHandover.isEnabled, CatSettings.shared.handoverVoice else { return }
+        prepare()
+        guard let p = player, now - lastPlayed > 1.0 else { return }
+        lastPlayed = now
+        p.currentTime = 0
+        p.play()
+    }
+
+    /// 关掉配音时立刻停掉正在播的这一声
+    func stop() { player?.stop() }
+}
+
+// MARK: - 外观快照
+
+/// 一只猫的完整外观（毛色 + 瞳色 + 自定义猫 ID）。
+/// 切换动画期间不改动全局设置，只把两份快照分别喂给渲染器，播完才提交。
+struct CatLook: Equatable {
+    var coat: CatCoatTheme
+    var eye: EyeColorTheme
+    var petID: String?
+
+    static var current: CatLook {
+        CatLook(coat: CatSettings.shared.coatTheme,
+                eye: CatSettings.shared.eyeTheme,
+                petID: PetLibrary.shared.active?.id)
+    }
+
+    static func look(for option: CoatOption) -> CatLook {
+        switch option {
+        case .classic(let coat):
+            return CatLook(coat: coat, eye: coat.signatureEye, petID: nil)
+        case .pet(let id):
+            guard let pet = PetLibrary.shared.pet(id: id) else { return .current }
+            // 自定义猫的瞳色由 PetSpec 决定，eyeTheme 只是回退值
+            return CatLook(coat: pet.style.baseCoat, eye: CatSettings.shared.eyeTheme, petID: id)
+        }
+    }
+
+    /// 经典黑猫：入场沿用原版侧身帧，落座后切回 CoolCat 自己的待机形象
+    var isClassicBlack: Bool {
+        guard petID == nil else { return false }
+        if case .classicBlack = coat { return true }
+        return false
+    }
+
+    /// 把这份外观写进全局设置（只在动画结束时调用一次）
+    func apply() {
+        let settings = CatSettings.shared
+        settings.customPetID = petID
+        settings.coatTheme = coat
+        settings.eyeTheme = eye
+    }
+}
+
+// MARK: - 时间线
+
+/// 九段式「相遇 → 对峙 → 交接」编排。数值集中在这里，方便整体提速或缩短。
+/// 单位：秒。
+private enum Beat {
+    static let approachEnd: CGFloat = 1.55   // 新猫走到旧猫面前
+    static let braceEnd: CGFloat = 2.42      // 双双弓背压低，对峙开始（配音从这里起）
+    static let duelEnd: CGFloat = 5.42       // 弓背炸毛对峙
+    static let turnEnd: CGFloat = 6.00       // 旧猫转身
+    static let exitEnd: CGFloat = 7.92       // 旧猫离场
+    static let watchEnd: CGFloat = 8.15      // 新猫目送
+    static let walkEnd: CGFloat = 9.25       // 新猫走向座位
+    static let sitEnd: CGFloat = 10.20       // 坐下
+    static let total: CGFloat = 10.58        // 收尾，交回主画面
+}
+
+private func clamp01(_ v: CGFloat) -> CGFloat { min(1, max(0, v)) }
+private func smooth(_ v: CGFloat) -> CGFloat { v * v * (3 - 2 * v) }
+private func ramp(_ t: CGFloat, _ a: CGFloat, _ b: CGFloat) -> CGFloat {
+    smooth(clamp01((t - a) / (b - a)))
+}
+private func linear(_ t: CGFloat, _ a: CGFloat, _ b: CGFloat) -> CGFloat {
+    clamp01((t - a) / (b - a))
+}
+private func mix(_ a: CGFloat, _ b: CGFloat, _ k: CGFloat) -> CGFloat { a + (b - a) * k }
+
+// MARK: - 帧数据
+
+struct HandoverCat {
+    var look: CatLook
+    /// 脚底中点在主画布（360x320）里的位置
+    var x: CGFloat
+    var y: CGFloat
+    /// 1 = 朝右，-1 = 朝左
+    var facing: CGFloat
+    var pose: RoamPose
+    var phase: CGFloat
+    var alpha: CGFloat
+    var scale: CGFloat
+    /// 弓背炸毛程度 0...1（对峙时）
+    var arch: CGFloat
+}
+
+extension CatLook {
+    /// 交接动画用的原版风格配色 key。
+    /// 所有内置猫都按原版渲染器的画风烘焙了对应配色，过场里一律使用这套形象。
+    var handoverBreed: String {
+        if let id = petID { return id }
+        switch coat {
+        case .classicBlack: return "original-black"
+        case .siamese: return "classic-siamese"
+        case .shorthair: return "classic-shorthair"
+        case .orangeWhite: return "classic-orangewhite"
+        }
+    }
+}
+
+struct HandoverFrame {
+    /// 交接动画已播放的时间（毫秒），交给原版时间轴生成帧
+    var elapsed: CGFloat
+    /// 旧猫；离场后为 nil
+    var resident: HandoverCat?
+    /// 新猫
+    var visitor: HandoverCat
+    var clipMinX: CGFloat
+    var clipMaxX: CGFloat
+}
+
+// MARK: - 状态机
+
+final class CatHandover {
+    static let shared = CatHandover()
+
+    /// 总开关：关掉后所有切换回到「点了立刻换」的原行为
+    static var isEnabled = true
+
+    private var from: CatLook?
+    private var to: CatLook?
+    private var start: CFTimeInterval?
+    private var queued: CoatOption?
+    private var duelPlayed = false
+
+    /// 已选中但还没生效的外观，让设置面板的缩略图立刻高亮
+    private(set) var targetOption: CoatOption?
+
+    var isPlaying: Bool { start != nil }
+
+    /// 请求换猫。返回 true 表示动画已接管，调用方不要再直接改全局设置。
+    @discardableResult
+    func request(_ option: CoatOption, now: CFTimeInterval = CACurrentMediaTime()) -> Bool {
+        guard Self.isEnabled else { return false }
+        let target = CatLook.look(for: option)
+        if !isPlaying && target == CatLook.current { return false }
+
+        targetOption = option
+        if isPlaying {
+            // 播放中又点了一只：排到队尾，播完接着来一段，不打断当前动画
+            queued = option
+            return true
+        }
+        from = CatLook.current
+        to = target
+        start = now
+        duelPlayed = false
+        CatDuelVoice.shared.prepare()
+        return true
+    }
+
+    /// 每帧调用一次。返回动画帧；返回 nil 表示已结束（外观此时才真正提交）。
+    func tick(now: CFTimeInterval = CACurrentMediaTime()) -> HandoverFrame? {
+        guard let begin = start, let old = from, let new = to else { return nil }
+        let t = CGFloat(now - begin)
+        if t >= Beat.total {
+            finish(now: now)
+            return nil
+        }
+        // 对峙开始（2.42s）叫一声；配音 3 秒，正好覆盖到 5.42s 对峙结束
+        if !duelPlayed && t >= Beat.braceEnd {
+            duelPlayed = true
+            CatDuelVoice.shared.play(now: now)
+        }
+        return frame(at: t, from: old, to: new)
+    }
+
+    private func finish(now: CFTimeInterval) {
+        let committed = to
+        let next = queued
+        committed?.apply()
+        from = nil
+        to = nil
+        start = nil
+        queued = nil
+        targetOption = nil
+        duelPlayed = false
+        if let option = next { _ = request(option, now: now) }
+    }
+
+    /// 把时间轴换算成两只侧身猫的位姿
+    private func frame(at t: CGFloat, from old: CatLook, to new: CatLook) -> HandoverFrame {
+        let approach = ramp(t, 0, Beat.approachEnd)
+        let brace = ramp(t, Beat.approachEnd, Beat.braceEnd)
+        let duel = linear(t, Beat.braceEnd, Beat.duelEnd)
+        let turn = ramp(t, Beat.duelEnd, Beat.turnEnd)
+        let exit = ramp(t, Beat.turnEnd, Beat.exitEnd)
+        let walk = ramp(t, Beat.watchEnd, Beat.walkEnd)
+        let sit = ramp(t, Beat.walkEnd, Beat.sitEnd)
+
+        let groundY = CatPhysics.seatAnchor.y            // 226
+        let stageW = CatPhysics.canvasSize.width          // 360
+        let stride = t * 9
+
+        // 新猫：从画面左外走进 → 停在旧猫对面（鼻尖对鼻尖）→ 走到座位
+        let visitorX = mix(mix(-72, 176, approach), CatPhysics.seatAnchor.x, walk)
+                     + sin(duel * .pi * 6) * 2.6 * (1 - walk)
+        let visitorPose: RoamPose = sit > 0.25 ? .sit
+            : (walk > 0.02 ? .walk : (brace > 0.15 ? .crouch : .walk))
+        let visitor = HandoverCat(
+            look: new, x: visitorX, y: groundY,
+            facing: 1, pose: visitorPose, phase: stride,
+            alpha: min(1, t / 0.35), scale: 0.95,
+            arch: brace * (1 - walk)
+        )
+
+        // 旧猫：原地迎客 → 转身 → 弓着背向右走出画面
+        let residentX = mix(286, 430, exit)
+        var resident: HandoverCat? = nil
+        if t < Beat.exitEnd {
+            resident = HandoverCat(
+                look: old, x: residentX, y: groundY,
+                facing: turn > 0.5 ? 1 : -1,
+                pose: exit > 0.02 ? .walk : (brace > 0.15 ? .crouch : .stand),
+                phase: stride + .pi,
+                alpha: 1 - ramp(t, Beat.exitEnd - 0.45, Beat.exitEnd),
+                scale: 0.95,
+                arch: brace
+            )
+        }
+
+        return HandoverFrame(elapsed: t * 1000,
+                             resident: resident, visitor: visitor,
+                             clipMinX: 0, clipMaxX: stageW)
+    }
+}
+
+// MARK: - 绘制
+
+extension CatHandover {
+    /// 画一帧：先借主渲染器画「座位空着」的背景（键盘、鼠标），再叠两只侧身猫。
+    /// 过场主体用原版逐帧烘焙；经典黑猫在落座阶段按原版时间线淡入自己的待机形象。
+    static func draw(frame: HandoverFrame, in ctx: CGContext,
+                     physics: CatPhysics, now: CFTimeInterval) {
+        let savedAway = physics.catAway
+        physics.catAway = true
+        CatRenderer.draw(in: ctx, physics: physics, showPermissionPill: false, forceHostCat: true)
+        physics.catAway = savedAway
+
+        ctx.saveGState()
+        ctx.setAllowsAntialiasing(true)
+        ctx.setShouldAntialias(true)
+        ctx.clip(to: CGRect(x: frame.clipMinX, y: 0,
+                            width: frame.clipMaxX - frame.clipMinX,
+                            height: CatPhysics.canvasSize.height))
+        if let old = frame.resident {
+            drawCat(old, role: "resident", elapsed: frame.elapsed, in: ctx,
+                    now: now, physics: physics)
+        }
+        drawCat(frame.visitor, role: "visitor", elapsed: frame.elapsed, in: ctx,
+                now: now, physics: physics)
+        ctx.restoreGState()
+    }
+
+    private static func drawCat(_ cat: HandoverCat, role: String, elapsed: CGFloat,
+                                in ctx: CGContext, now: CFTimeInterval,
+                                physics: CatPhysics) {
+        // 经典黑猫：入场/对峙/走动用原版侧身帧；落座阶段按原版 stand 曲线
+        // 淡出侧身、淡入 CoolCat 自己的经典黑猫待机形象，细节与常驻画面完全一致。
+        if role == "visitor", cat.look.isClassicBlack {
+            drawClassicBlackVisitor(cat, elapsed: elapsed, in: ctx,
+                                    now: now, physics: physics)
+            return
+        }
+        HandoverFramePlayer.shared.draw(breed: cat.look.handoverBreed, role: role,
+                                        elapsedMs: elapsed, in: ctx)
+    }
+
+    /// 原版时间线里 stand 从 9530ms 开始衰减，到 10200ms 归零并由正面待机姿态接管。
+    /// 这里沿用同一条曲线，只把「正面待机」换成 CoolCat 经典黑猫自己的渲染结果。
+    private static func drawClassicBlackVisitor(_ cat: HandoverCat, elapsed: CGFloat,
+                                                in ctx: CGContext, now: CFTimeInterval,
+                                                physics: CatPhysics) {
+        let stand = 1 - smooth(clamp01((elapsed - 9530) / (10200 - 9530)))
+        let frontAlpha = 1 - stand
+
+        if frontAlpha > 0.001 {
+            let settings = CatSettings.shared
+            let saved = (settings.coatTheme, settings.eyeTheme, settings.customPetID)
+            defer { (settings.coatTheme, settings.eyeTheme, settings.customPetID) = saved }
+            cat.look.apply()
+
+            let savedAway = physics.catAway
+            physics.catAway = false
+            ctx.saveGState()
+            ctx.setAlpha(frontAlpha)
+            CatRenderer.draw(in: ctx, physics: physics, showPermissionPill: false,
+                             forceHostCat: true)
+            ctx.restoreGState()
+            physics.catAway = savedAway
+        }
+
+        if stand > 0.001, elapsed < 10200 {
+            ctx.saveGState()
+            ctx.setAlpha(stand)
+            HandoverFramePlayer.shared.draw(breed: cat.look.handoverBreed, role: "visitor",
+                                            elapsedMs: elapsed, in: ctx)
+            ctx.restoreGState()
+        }
+    }
+}

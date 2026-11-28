@@ -1,1 +1,201 @@
-aW1wb3J0IEFwcEtpdAoKLy8gTUFSSzogLSBQZXQgU3BlYwoKLy8vIOS4gOWPqueMq+eahOWkluinguaVsOaNru+8mumFjeiJsiArIOW9oueKtuWPguaVsOOAgua4suafk+aXtuWAn+eUqOS4gOWPquWGhee9rueMq+eahOeUu+azle+8iHN0eWxlLmJhc2VDb2F077yJ77yM5YaN5oyJ6L+Z6YeM55qE5pWw5o2u6YeN5paw5LiK6Imy44CB6LCD5b2i54q244CCCi8vLyDlhoXnva7nmoTmlrDnjKvlkozku6XlkI7nlKjmiLfoh6rlrprkuYnnmoTnjKvpg73nlKjov5nkuKrmoLzlvI/vvIhDb2RhYmxl77yM5Y+v5a2Y5oiQIEpTT07vvInjgIIKc3RydWN0IFBldFNwZWM6IENvZGFibGUsIEVxdWF0YWJsZSwgSWRlbnRpZmlhYmxlIHsKICAgIC8vLyDlgJ/nlKjlk6rlj6rlhoXnva7njKvnmoTnlLvms5UKICAgIGVudW0gU3R5bGU6IFN0cmluZywgQ29kYWJsZSwgQ2FzZUl0ZXJhYmxlIHsKICAgICAgICAvLy8g57qv6Imy77yI5YCf5bCP6buR54yr77yJCiAgICAgICAgY2FzZSBzb2xpZAogICAgICAgIC8vLyDomY7mlpEgKyDnmb3ogprnmq7vvIjlgJ/nvo7nn63vvIkKICAgICAgICBjYXNlIHRhYmJ5CiAgICAgICAgLy8vIOeZveW6lSArIOiJsuWdl++8iOWAn+apmOeZve+8iQogICAgICAgIGNhc2UgYmljb2xvcgogICAgICAgIC8vLyDmtYXoibLouqvkvZMgKyDmt7HoibLohLgv6ICzL+eIqi/lsL7vvIjlgJ/mmrnnvZfvvIkKICAgICAgICBjYXNlIGNvbG9ycG9pbnQKCiAgICAgICAgdmFyIGJhc2VDb2F0OiBDYXRDb2F0VGhlbWUgewogICAgICAgICAgICBzd2l0Y2ggc2VsZiB7CiAgICAgICAgICAgIGNhc2UgLnNvbGlkOiByZXR1cm4gLmNsYXNzaWNCbGFjawogICAgICAgICAgICBjYXNlIC50YWJieTogcmV0dXJuIC5zaG9ydGhhaXIKICAgICAgICAgICAgY2FzZSAuYmljb2xvcjogcmV0dXJuIC5vcmFuZ2VXaGl0ZQogICAgICAgICAgICBjYXNlIC5jb2xvcnBvaW50OiByZXR1cm4gLnNpYW1lc2UKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBlbnVtIEhlYWRTaGFwZTogU3RyaW5nLCBDb2RhYmxlIHsKICAgICAgICAvLy8g5ZyG6IS477yI5aSn5aSa5pWw54yr77yJCiAgICAgICAgY2FzZSByb3VuZAogICAgICAgIC8vLyDmpZTlvaIgLyDlgJLkuInop5LvvIjlvrfmlofjgIHkuJzmlrnnn63mr5vvvInvvJrlpLTpobblubPjgIHpoqfpqqjlrr3jgIHlsI/lsJbkuIvlt7QKICAgICAgICBjYXNlIHdlZGdlCiAgICB9CgogICAgZW51bSBFYXJTdHlsZTogU3RyaW5nLCBDb2RhYmxlIHsKICAgICAgICAvLy8g5pmu6YCa56uL6ICzCiAgICAgICAgY2FzZSBwb2ludGVkCiAgICAgICAgLy8vIOaKmOiAs++8iOiLj+agvOWFsOaKmOiAs++8iQogICAgICAgIGNhc2UgZm9sZGVkCiAgICAgICAgLy8vIOWwj+WchuiAswogICAgICAgIGNhc2Ugcm91bmQKICAgICAgICAvLy8g5Z6C6ICz77yI54uX44CB5Z6C6ICz5YWU77yJCiAgICAgICAgY2FzZSBmbG9wcHkKICAgIH0KCiAgICBzdHJ1Y3QgU2hhcGU6IENvZGFibGUsIEVxdWF0YWJsZSB7CiAgICAgICAgdmFyIGVhclN0eWxlOiBFYXJTdHlsZSA9IC5wb2ludGVkCiAgICAgICAgLy8vIOiAs+acteWkp+Wwj+ezu+aVsAogICAgICAgIHZhciBlYXJTaXplOiBEb3VibGUgPSAxCiAgICAgICAgLy8vIOi6q+S9k+WuveW6puezu+aVsO+8iOiDlueYpu+8iQogICAgICAgIHZhciBib2R5V2lkdGg6IERvdWJsZSA9IDEKICAgICAgICAvLy8g5bC+5be057KX57uG57O75pWwCiAgICAgICAgdmFyIHRhaWxXaWR0aDogRG91YmxlID0gMQogICAgICAgIC8vLyDohLjlrr3ns7vmlbDvvIjog5bohLjnjKvkuKTpoormm7TpvJPvvIkKICAgICAgICB2YXIgaGVhZFdpZHRoOiBEb3VibGUgPSAxCiAgICAgICAgLy8vIOmVv+avm++8muS4pOmiiuiTrOavmwogICAgICAgIHZhciBmbHVmZnkgPSBmYWxzZQogICAgICAgIC8vLyDogLPmnLXlkJHlpJbmkofnmoTop5LluqbvvIjlvKfluqbvvInvvJrlvrfmlofljbfmr5vpgqPnp43mi5vpo47ogLMKICAgICAgICB2YXIgZWFyRmxhcmU6IERvdWJsZSA9IDAKICAgICAgICAvLy8g55y8552b5aSn5bCP57O75pWwCiAgICAgICAgdmFyIGV5ZVNjYWxlOiBEb3VibGUgPSAxCiAgICAgICAgLy8vIOWNt+iDoemhu++8iOW+t+aWh+OAgeafr+WwvOaWr+WNt+avm+eMq++8iQogICAgICAgIHZhciBjdXJseVdoaXNrZXJzID0gZmFsc2UKICAgICAgICAvLy8g6Lqr5LiK55qE5Y235q+b57q555CGCiAgICAgICAgdmFyIHdhdnlDb2F0ID0gZmFsc2UKICAgICAgICAvLy8g5aS06YOo5aSn5bCP57O75pWw77yI5pW06aKX5aS06L+e5ZCM5LqU5a6Y44CB6ICz5py1562J5q+U57yp5pS+77yJCiAgICAgICAgdmFyIGhlYWRTaXplOiBEb3VibGUgPSAxCiAgICAgICAgLy8vIOiFv+eyl+e7huezu+aVsO+8iOS8uOWHuuWOu+aJk+Wtl+OAgeaLv+m8oOagh+aXtueahOWJjeiFv++8iQogICAgICAgIHZhciBsaW1iV2lkdGg6IERvdWJsZSA9IDEKICAgICAgICB2YXIgaGVhZFNoYXBlOiBIZWFkU2hhcGUgPSAucm91bmQKICAgIH0KCiAgICBsZXQgaWQ6IFN0cmluZwogICAgdmFyIG5hbWU6IFN0cmluZwogICAgdmFyIHN0eWxlOiBTdHlsZQogICAgLy8vIOS4u+iJsu+8mue6r+iJsueahOavm+iJsiAvIOiZjuaWkeeahOW6leiJsiAvIOWPjOiJsueahOiJsuWdlyAvIOmHjeeCueiJsueahOiEuOiAs+eIquWwvgogICAgdmFyIG1haW46IFN0cmluZwogICAgLy8vIOWJr+iJsu+8muiZjuaWkeWSjOWPjOiJsueahOeZveiCmueariAvIOmHjeeCueiJsueahOi6q+S9kwogICAgdmFyIHNlY29uZGFyeTogU3RyaW5nCiAgICAvLy8g54K557yA6Imy77ya6JmO5paR5p2h57q544CB6Imy5Z2X5LiK55qE6Iqx57q5CiAgICB2YXIgYWNjZW50OiBTdHJpbmcKICAgIHZhciBleWU6IFN0cmluZwogICAgLy8vIOm4s+m4r+ecvO+8muW3puecvOeahOminOiJsu+8iG5pbCA9IOS4pOWPquecvOS4gOagt++8iQogICAgdmFyIGV5ZTI6IFN0cmluZz8KICAgIHZhciBzaGFwZSA9IFNoYXBlKCkKICAgIC8vLyDkuInoirHvvJrlj4zoibLln7rnoYDkuIrlho3liqDpu5HoibLoibLlnZfvvIjlj6rlr7kgYmljb2xvciDnlJ/mlYjvvIkKICAgIHZhciB0cmljb2xvcjogQm9vbD8KICAgIC8vLyDlpKfnmb3ohLjvvJrnmb3mlpHku47pop3lpLTkuIDpgZPnu4bnur/lvoDkuIvlvKDlvIDvvIznm5bkvY/kuKTnnLzkuYvpl7TlkozmlbTkuKrkuIvljYrlvKDohLjvvIjpu5Hnmb3lvrfmlofjgIHlpbbniZvnjKvpgqPnp43vvIkKICAgIHZhciB3aGl0ZUZhY2U6IEJvb2w/CiAgICAvLy8g55m96IW/77ya5Ly45Ye65Y6755qE5YmN6IW/5pW05p2h55So5Ymv6Imy77yI55m977yJ77yM5LiN55S75rex6Imy6IW/CiAgICB2YXIgd2hpdGVMZWdzOiBCb29sPwoKICAgIHZhciBtYWluQ29sb3I6IE5TQ29sb3IgeyBIZXhDb2xvci5jb2xvcihtYWluKSB9CiAgICB2YXIgc2Vjb25kYXJ5Q29sb3I6IE5TQ29sb3IgeyBIZXhDb2xvci5jb2xvcihzZWNvbmRhcnkpIH0KICAgIHZhciBhY2NlbnRDb2xvcjogTlNDb2xvciB7IEhleENvbG9yLmNvbG9yKGFjY2VudCkgfQogICAgdmFyIGV5ZUNvbG9yOiBOU0NvbG9yIHsgSGV4Q29sb3IuY29sb3IoZXllKSB9CiAgICB2YXIgc2Vjb25kRXllQ29sb3I6IE5TQ29sb3I/IHsgZXllMi5tYXAoSGV4Q29sb3IuY29sb3IpIH0KfQoKLy8gTUFSSzogLSBDb2xvciBIZWxwZXJzCgplbnVtIEhleENvbG9yIHsKICAgIC8vLyAiI1JSR0dCQiIgLyAiUlJHR0JCIiDihpIgTlNDb2xvcu+8m+agvOW8j+S4jeWvuei/lOWbnuWTgee6ou+8jOS4gOecvOiDveeci+WHuumFjee9ruWGmemUmeS6hgogICAgc3RhdGljIGZ1bmMgY29sb3IoXyBoZXg6IFN0cmluZykgLT4gTlNDb2xvciB7CiAgICAgICAgbGV0IGRpZ2l0cyA9IGhleC50cmltbWluZ0NoYXJhY3RlcnMoaW46IENoYXJhY3RlclNldChjaGFyYWN0ZXJzSW46ICIjICIpKQogICAgICAgIGd1YXJkIGRpZ2l0cy5jb3VudCA9PSA2LCBsZXQgdmFsdWUgPSBJbnQoZGlnaXRzLCByYWRpeDogMTYpIGVsc2UgeyByZXR1cm4gLm1hZ2VudGEgfQogICAgICAgIHJldHVybiBOU0NvbG9yKGNhbGlicmF0ZWRSZWQ6IENHRmxvYXQoKHZhbHVlID4+IDE2KSAmIDI1NSkgLyAyNTUsCiAgICAgICAgICAgICAgICAgICAgICAgZ3JlZW46IENHRmxvYXQoKHZhbHVlID4+IDgpICYgMjU1KSAvIDI1NSwKICAgICAgICAgICAgICAgICAgICAgICBibHVlOiBDR0Zsb2F0KHZhbHVlICYgMjU1KSAvIDI1NSwgYWxwaGE6IDEpCiAgICB9CgogICAgLy8vIOe6v+aAp+a3t+iJsu+8mnQgPSAwIOKGkiBh77yMdCA9IDEg4oaSIGIKICAgIHN0YXRpYyBmdW5jIG1peChfIGE6IE5TQ29sb3IsIF8gYjogTlNDb2xvciwgXyB0OiBDR0Zsb2F0LCBhbHBoYTogQ0dGbG9hdCA9IDEpIC0+IE5TQ29sb3IgewogICAgICAgIGxldCBjYSA9IGEudXNpbmdDb2xvclNwYWNlKC5kZXZpY2VSR0IpID8/IGEsIGNiID0gYi51c2luZ0NvbG9yU3BhY2UoLmRldmljZVJHQikgPz8gYgogICAgICAgIGZ1bmMgbGVycChfIHg6IENHRmxvYXQsIF8geTogQ0dGbG9hdCkgLT4gQ0dGbG9hdCB7IHggKyAoeSAtIHgpICogdCB9CiAgICAgICAgcmV0dXJuIE5TQ29sb3IoY2FsaWJyYXRlZFJlZDogbGVycChjYS5yZWRDb21wb25lbnQsIGNiLnJlZENvbXBvbmVudCksCiAgICAgICAgICAgICAgICAgICAgICAgZ3JlZW46IGxlcnAoY2EuZ3JlZW5Db21wb25lbnQsIGNiLmdyZWVuQ29tcG9uZW50KSwKICAgICAgICAgICAgICAgICAgICAgICBibHVlOiBsZXJwKGNhLmJsdWVDb21wb25lbnQsIGNiLmJsdWVDb21wb25lbnQpLCBhbHBoYTogYWxwaGEpCiAgICB9CgogICAgLy8vIOebuOWvueS6ruW6pu+8iDAg6buRIOKApiAxIOeZve+8ie+8muWGs+WumuaPj+e6v+OAgeiDoemhu+eUqOa3seiJsui/mOaYr+a1heiJsgogICAgc3RhdGljIGZ1bmMgbHVtaW5hbmNlKF8gY29sb3I6IE5TQ29sb3IpIC0+IENHRmxvYXQgewogICAgICAgIGxldCBjID0gY29sb3IudXNpbmdDb2xvclNwYWNlKC5kZXZpY2VSR0IpID8/IGNvbG9yCiAgICAgICAgcmV0dXJuIDAuMjEyNiAqIGMucmVkQ29tcG9uZW50ICsgMC43MTUyICogYy5ncmVlbkNvbXBvbmVudCArIDAuMDcyMiAqIGMuYmx1ZUNvbXBvbmVudAogICAgfQp9CgovLyBNQVJLOiAtIExpYnJhcnkKCi8vLyDlj6/pgInnmoTnjKvvvJrlhoXnva7nmoQgNCDlj6rnu4/lhbjnjKvvvIjkuI3otbAgUGV0U3BlY++8jOeUu+mdouWSjOS7peWJjemAkOWDj+e0oOS4gOiHtO+8iSsg5YaF572u5paw54yr77yIUGV0U3BlYyDpooTorr7vvInjgIIKZmluYWwgY2xhc3MgUGV0TGlicmFyeSB7CiAgICBzdGF0aWMgbGV0IHNoYXJlZCA9IFBldExpYnJhcnkoKQoKICAgIHN0YXRpYyBsZXQgYnVpbHRJbnM6IFtQZXRTcGVjXSA9IFsKICAgICAgICAvLyDljp/niYjkuInlj6rnjKvvvJrluLjpqbvnlLvpnaLnm7TmjqXmkq3mlL7ku47ljp/niYjmuLLmn5Plmajlr7zlh7rnmoTluKfvvIzphY3oibLlj6rnlKjkuo7lm57pgIDnu5jliLYKICAgICAgICBQZXRTcGVjKGlkOiAib3JpZ2luYWwtYmxhY2siLCBuYW1lOiAi5Y6f54mIwrflsI/pu5HnjKsiLCBzdHlsZTogLnNvbGlkLAogICAgICAgICAgICAgICAgbWFpbjogIiMxOTE3MUIiLCBzZWNvbmRhcnk6ICIjMTkxNzFCIiwgYWNjZW50OiAiIzBEMEMwRSIsIGV5ZTogIiNDOUYyNDAiKSwKICAgICAgICBQZXRTcGVjKGlkOiAib3JpZ2luYWwtc2lhbWVzZSIsIG5hbWU6ICLljp/niYjCt+aauee9l+eMqyIsIHN0eWxlOiAuY29sb3Jwb2ludCwKICAgICAgICAgICAgICAgIG1haW46ICIjNkI1NTQ5Iiwgc2Vjb25kYXJ5OiAiI0VGRTJDQyIsIGFjY2VudDogIiM0QTNCMzIiLCBleWU6ICIjNEZDM0Y3IiksCiAgICAgICAgUGV0U3BlYyhpZDogIm9yaWdpbmFsLWh1YW5nem9uZ3ppIiwgbmFtZTogIuWOn+eJiMK35qmY54yrIiwgc3R5bGU6IC5iaWNvbG9yLAogICAgICAgICAgICAgICAgbWFpbjogIiNFMzlBNEYiLCBzZWNvbmRhcnk6ICIjRkZGNkU2IiwgYWNjZW50OiAiI0I5NkYyRSIsIGV5ZTogIiM3OUI4NUMiKSwKICAgICAgICBQZXRTcGVjKGlkOiAib3JhbmdlLXRhYmJ5IiwgbmFtZTogIuWkp+apmCIsIHN0eWxlOiAudGFiYnksCiAgICAgICAgICAgICAgICBtYWluOiAiI0U5QTE1QiIsIHNlY29uZGFyeTogIiNGQkYzRTYiLCBhY2NlbnQ6ICIjQzA3MDJGIiwgZXllOiAiIzdCQzk2RiIsCiAgICAgICAgICAgICAgICBzaGFwZTogLmluaXQoYm9keVdpZHRoOiAxLjE0LCB0YWlsV2lkdGg6IDEuMSwgaGVhZFdpZHRoOiAxLjEpKSwKICAgICAgICBQZXRTcGVjKGlkOiAiZHJhZ29uLWxpIiwgbmFtZTogIueLuOiKseeMqyIsIHN0eWxlOiAudGFiYnksCiAgICAgICAgICAgICAgICBtYWluOiAiIzlDOEE2RSIsIHNlY29uZGFyeTogIiNFRkU2RDYiLCBhY2NlbnQ6ICIjM0UzNTJCIiwgZXllOiAiI0M5RDg1QSIsCiAgICAgICAgICAgICAgICBzaGFwZTogLmluaXQoZWFyU2l6ZTogMS4xLCBoZWFkV2lkdGg6IDAuOTYpKSwKICAgICAgICBQZXRTcGVjKGlkOiAidHV4ZWRvIiwgbmFtZTogIuWltueJm+eMqyIsIHN0eWxlOiAuYmljb2xvciwKICAgICAgICAgICAgICAgIG1haW46ICIjMjMyMzI2Iiwgc2Vjb25kYXJ5OiAiI0Y3RjVGMCIsIGFjY2VudDogIiMyMzIzMjYiLCBleWU6ICIjRTlDODRBIiksCiAgICAgICAgUGV0U3BlYyhpZDogImNhbGljbyIsIG5hbWU6ICLkuInoirEiLCBzdHlsZTogLmJpY29sb3IsCiAgICAgICAgICAgICAgICBtYWluOiAiI0UzOUE0RiIsIHNlY29uZGFyeTogIiNGQUY2RUUiLCBhY2NlbnQ6ICIjMkUyQTI4IiwgZXllOiAiI0Q5QTQzQiIsIHRyaWNvbG9yOiB0cnVlKSwKICAgICAgICBQZXRTcGVjKGlkOiAiYnJpdGlzaC1ibHVlIiwgbmFtZTogIuiLseefreiTneeMqyIsIHN0eWxlOiAuc29saWQsCiAgICAgICAgICAgICAgICBtYWluOiAiIzhDOTdBNiIsIHNlY29uZGFyeTogIiNBOUIyQkUiLCBhY2NlbnQ6ICIjNkU3ODg3IiwgZXllOiAiI0U4QTEzQSIsCiAgICAgICAgICAgICAgICBzaGFwZTogLmluaXQoZWFyU2l6ZTogMC44LCBib2R5V2lkdGg6IDEuMTIsIGhlYWRXaWR0aDogMS4xNikpLAogICAgICAgIFBldFNwZWMoaWQ6ICJzY290dGlzaC1mb2xkIiwgbmFtZTogIuaKmOiAs+eMqyIsIHN0eWxlOiAudGFiYnksCiAgICAgICAgICAgICAgICBtYWluOiAiI0M5Q0REMyIsIHNlY29uZGFyeTogIiNGNkY0RjAiLCBhY2NlbnQ6ICIjNkY3NDdDIiwgZXllOiAiI0UyQjA0QSIsCiAgICAgICAgICAgICAgICBzaGFwZTogLmluaXQoZWFyU3R5bGU6IC5mb2xkZWQsIGhlYWRXaWR0aDogMS4wOCkpLAogICAgICAgIFBldFNwZWMoaWQ6ICJyYWdkb2xsIiwgbmFtZTogIuW4g+WBtueMqyIsIHN0eWxlOiAuY29sb3Jwb2ludCwKICAgICAgICAgICAgICAgIG1haW46ICIjN0U3MjgwIiwgc2Vjb25kYXJ5OiAiI0Y3RjJFQyIsIGFjY2VudDogIiM1RTU0NjMiLCBleWU6ICIjNUZBOEYwIiwKICAgICAgICAgICAgICAgIHNoYXBlOiAuaW5pdChib2R5V2lkdGg6IDEuMDYsIHRhaWxXaWR0aDogMS4xMikpLAogICAgICAgIFBldFNwZWMoaWQ6ICJ3aGl0ZSIsIG5hbWU6ICLlsI/nmb0iLCBzdHlsZTogLnNvbGlkLAogICAgICAgICAgICAgICAgbWFpbjogIiNGNEYxRUIiLCBzZWNvbmRhcnk6ICIjRkZGRkZGIiwgYWNjZW50OiAiI0Q5RDNDOSIsIGV5ZTogIiM3RkM0RjIiLCBleWUyOiAiI0U4QjY0QSIpLAogICAgICAgIFBldFNwZWMoaWQ6ICJnb2xkZW4iLCBuYW1lOiAi6YeR5riQ5bGCIiwgc3R5bGU6IC5zb2xpZCwKICAgICAgICAgICAgICAgIG1haW46ICIjRERCMDcwIiwgc2Vjb25kYXJ5OiAiI0YxRDlBOCIsIGFjY2VudDogIiNCOThBNEMiLCBleWU6ICIjNkZCODZBIiwKICAgICAgICAgICAgICAgIHNoYXBlOiAuaW5pdChlYXJTaXplOiAwLjksIGJvZHlXaWR0aDogMS4wOCwgaGVhZFdpZHRoOiAxLjA2LCBmbHVmZnk6IHRydWUpKSwKICAgICAgICAvLyDlvrfmlofljbfmr5vvvIjpu5Hnmb3vvInvvJrpu5HlpLTpobbpu5HogLPmnLXjgIHlpKfnmb3ohLjjgIHmt7Hok53ngbDlpKfnnLznnZvjgIHotoXlpKfmi5vpo47ogLPjgIHljbfog6HpobvjgIHouqvkuIrlsI/ljbfmr5sKICAgICAgICBQZXRTcGVjKGlkOiAiZGV2b24tcmV4IiwgbmFtZTogIuW+t+aWh+WNt+avmyIsIHN0eWxlOiAuYmljb2xvciwKICAgICAgICAgICAgICAgIG1haW46ICIjMkEyNTI3Iiwgc2Vjb25kYXJ5OiAiI0ZCRjhGNCIsIGFjY2VudDogIiMyQTI1MjciLCBleWU6ICIjNEM2Nzg3IiwKICAgICAgICAgICAgICAgIHNoYXBlOiAuaW5pdChlYXJTaXplOiAxLjY1LCBib2R5V2lkdGg6IDAuNjQsIHRhaWxXaWR0aDogMC43OCwgaGVhZFdpZHRoOiAxLjAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZWFyRmxhcmU6IDAuNjIsIGV5ZVNjYWxlOiAwLjk0LCBjdXJseVdoaXNrZXJzOiB0cnVlLCB3YXZ5Q29hdDogdHJ1ZSwgaGVhZFNpemU6IDAuODQsIGxpbWJXaWR0aDogMC42OCwgaGVhZFNoYXBlOiAud2VkZ2UpLAogICAgICAgICAgICAgICAgd2hpdGVGYWNlOiB0cnVlLCB3aGl0ZUxlZ3M6IHRydWUpCiAgICBdCgogICAgcHJpdmF0ZSBpbml0KCkge30KCiAgICB2YXIgYWxsOiBbUGV0U3BlY10geyBTZWxmLmJ1aWx0SW5zIH0KCiAgICBmdW5jIHBldChpZDogU3RyaW5nKSAtPiBQZXRTcGVjPyB7IGFsbC5maXJzdCB7ICQwLmlkID09IGlkIH0gfQoKICAgIC8vLyDlvZPliY3pgInkuK3nmoQgUGV0U3BlYyDnjKvvvJvpgInnmoTmmK/nu4/lhbjnjKvml7bkuLogbmlsCiAgICB2YXIgYWN0aXZlOiBQZXRTcGVjPyB7CiAgICAgICAgZ3VhcmQgbGV0IGlkID0gQ2F0U2V0dGluZ3Muc2hhcmVkLmN1c3RvbVBldElEIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICBpZiBsZXQgY2FjaGVkID0gYWN0aXZlQ2FjaGUsIGNhY2hlZC5pZCA9PSBpZCB7IHJldHVybiBjYWNoZWQgfQogICAgICAgIGFjdGl2ZUNhY2hlID0gcGV0KGlkOiBpZCkKICAgICAgICByZXR1cm4gYWN0aXZlQ2FjaGUKICAgIH0KCiAgICBwcml2YXRlIHZhciBhY3RpdmVDYWNoZTogUGV0U3BlYz8KCiAgICAvLy8g5YiH5o2i5Yiw5p+Q5Y+q54yr77yaUGV0U3BlYyDnjKvlkIzml7bmioogY29hdFRoZW1lIOWIh+WIsOWug+WAn+eUqOeahOmCo+WPqu+8iOa4suafk+WZqOmdoOi/meS4qumAieeUu+azle+8iQogICAgZnVuYyBzZWxlY3QoXyBwZXQ6IFBldFNwZWM/KSB7CiAgICAgICAgbGV0IHNldHRpbmdzID0gQ2F0U2V0dGluZ3Muc2hhcmVkCiAgICAgICAgaWYgbGV0IHBldCB7CiAgICAgICAgICAgIHNldHRpbmdzLmNvYXRUaGVtZSA9IHBldC5zdHlsZS5iYXNlQ29hdAogICAgICAgICAgICBzZXR0aW5ncy5jdXN0b21QZXRJRCA9IHBldC5pZAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNldHRpbmdzLmN1c3RvbVBldElEID0gbmlsCiAgICAgICAgfQogICAgfQp9Cg==
+import AppKit
+
+// MARK: - Pet Spec
+
+/// 一只猫的外观数据：配色 + 形状参数。渲染时借用一只内置猫的画法（style.baseCoat），再按这里的数据重新上色、调形状。
+/// 内置的新猫和以后用户自定义的猫都用这个格式（Codable，可存成 JSON）。
+struct PetSpec: Codable, Equatable, Identifiable {
+    /// 借用哪只内置猫的画法
+    enum Style: String, Codable, CaseIterable {
+        /// 纯色（借小黑猫）
+        case solid
+        /// 虎斑 + 白肚皮（借美短）
+        case tabby
+        /// 白底 + 色块（借橘白）
+        case bicolor
+        /// 浅色身体 + 深色脸/耳/爪/尾（借暹罗）
+        case colorpoint
+
+        var baseCoat: CatCoatTheme {
+            switch self {
+            case .solid: return .classicBlack
+            case .tabby: return .shorthair
+            case .bicolor: return .orangeWhite
+            case .colorpoint: return .siamese
+            }
+        }
+    }
+
+    enum HeadShape: String, Codable {
+        /// 圆脸（大多数猫）
+        case round
+        /// 楔形 / 倒三角（德文、东方短毛）：头顶平、颧骨宽、小尖下巴
+        case wedge
+    }
+
+    enum EarStyle: String, Codable {
+        /// 普通立耳
+        case pointed
+        /// 折耳（苏格兰折耳）
+        case folded
+        /// 小圆耳
+        case round
+        /// 垂耳（狗、垂耳兔）
+        case floppy
+    }
+
+    struct Shape: Codable, Equatable {
+        var earStyle: EarStyle = .pointed
+        /// 耳朵大小系数
+        var earSize: Double = 1
+        /// 身体宽度系数（胖瘦）
+        var bodyWidth: Double = 1
+        /// 尾巴粗细系数
+        var tailWidth: Double = 1
+        /// 脸宽系数（胖脸猫两颊更鼓）
+        var headWidth: Double = 1
+        /// 长毛：两颊蓬毛
+        var fluffy = false
+        /// 耳朵向外撇的角度（弧度）：德文卷毛那种招风耳
+        var earFlare: Double = 0
+        /// 眼睛大小系数
+        var eyeScale: Double = 1
+        /// 卷胡须（德文、柯尼斯卷毛猫）
+        var curlyWhiskers = false
+        /// 身上的卷毛纹理
+        var wavyCoat = false
+        /// 头部大小系数（整颗头连同五官、耳朵等比缩放）
+        var headSize: Double = 1
+        /// 腿粗细系数（伸出去打字、拿鼠标时的前腿）
+        var limbWidth: Double = 1
+        var headShape: HeadShape = .round
+    }
+
+    let id: String
+    var name: String
+    var style: Style
+    /// 主色：纯色的毛色 / 虎斑的底色 / 双色的色块 / 重点色的脸耳爪尾
+    var main: String
+    /// 副色：虎斑和双色的白肚皮 / 重点色的身体
+    var secondary: String
+    /// 点缀色：虎斑条纹、色块上的花纹
+    var accent: String
+    var eye: String
+    /// 鸳鸯眼：左眼的颜色（nil = 两只眼一样）
+    var eye2: String?
+    var shape = Shape()
+    /// 三花：双色基础上再加黑色色块（只对 bicolor 生效）
+    var tricolor: Bool?
+    /// 大白脸：白斑从额头一道细线往下张开，盖住两眼之间和整个下半张脸（黑白德文、奶牛猫那种）
+    var whiteFace: Bool?
+    /// 白腿：伸出去的前腿整条用副色（白），不画深色腿
+    var whiteLegs: Bool?
+
+    var mainColor: NSColor { HexColor.color(main) }
+    var secondaryColor: NSColor { HexColor.color(secondary) }
+    var accentColor: NSColor { HexColor.color(accent) }
+    var eyeColor: NSColor { HexColor.color(eye) }
+    var secondEyeColor: NSColor? { eye2.map(HexColor.color) }
+}
+
+// MARK: - Color Helpers
+
+enum HexColor {
+    /// "#RRGGBB" / "RRGGBB" → NSColor；格式不对返回品红，一眼能看出配置写错了
+    static func color(_ hex: String) -> NSColor {
+        let digits = hex.trimmingCharacters(in: CharacterSet(charactersIn: "# "))
+        guard digits.count == 6, let value = Int(digits, radix: 16) else { return .magenta }
+        return NSColor(calibratedRed: CGFloat((value >> 16) & 255) / 255,
+                       green: CGFloat((value >> 8) & 255) / 255,
+                       blue: CGFloat(value & 255) / 255, alpha: 1)
+    }
+
+    /// 线性混色：t = 0 → a，t = 1 → b
+    static func mix(_ a: NSColor, _ b: NSColor, _ t: CGFloat, alpha: CGFloat = 1) -> NSColor {
+        let ca = a.usingColorSpace(.deviceRGB) ?? a, cb = b.usingColorSpace(.deviceRGB) ?? b
+        func lerp(_ x: CGFloat, _ y: CGFloat) -> CGFloat { x + (y - x) * t }
+        return NSColor(calibratedRed: lerp(ca.redComponent, cb.redComponent),
+                       green: lerp(ca.greenComponent, cb.greenComponent),
+                       blue: lerp(ca.blueComponent, cb.blueComponent), alpha: alpha)
+    }
+
+    /// 相对亮度（0 黑 … 1 白）：决定描线、胡须用深色还是浅色
+    static func luminance(_ color: NSColor) -> CGFloat {
+        let c = color.usingColorSpace(.deviceRGB) ?? color
+        return 0.2126 * c.redComponent + 0.7152 * c.greenComponent + 0.0722 * c.blueComponent
+    }
+}
+
+// MARK: - Library
+
+/// 可选的猫：内置的 4 只经典猫（不走 PetSpec，画面和以前逐像素一致）+ 内置新猫（PetSpec 预设）。
+final class PetLibrary {
+    static let shared = PetLibrary()
+
+    static let builtIns: [PetSpec] = [
+        // 原版三只猫：常驻画面直接播放从原版渲染器导出的帧，配色只用于回退绘制
+        PetSpec(id: "original-black", name: "原版·小黑猫", style: .solid,
+                main: "#19171B", secondary: "#19171B", accent: "#0D0C0E", eye: "#C9F240"),
+        PetSpec(id: "original-siamese", name: "原版·暹罗猫", style: .colorpoint,
+                main: "#6B5549", secondary: "#EFE2CC", accent: "#4A3B32", eye: "#4FC3F7"),
+        PetSpec(id: "original-huangzongzi", name: "原版·橘猫", style: .bicolor,
+                main: "#E39A4F", secondary: "#FFF6E6", accent: "#B96F2E", eye: "#79B85C"),
+        PetSpec(id: "orange-tabby", name: "大橘", style: .tabby,
+                main: "#E9A15B", secondary: "#FBF3E6", accent: "#C0702F", eye: "#7BC96F",
+                shape: .init(bodyWidth: 1.14, tailWidth: 1.1, headWidth: 1.1)),
+        PetSpec(id: "dragon-li", name: "狸花猫", style: .tabby,
+                main: "#9C8A6E", secondary: "#EFE6D6", accent: "#3E352B", eye: "#C9D85A",
+                shape: .init(earSize: 1.1, headWidth: 0.96)),
+        PetSpec(id: "tuxedo", name: "奶牛猫", style: .bicolor,
+                main: "#232326", secondary: "#F7F5F0", accent: "#232326", eye: "#E9C84A"),
+        PetSpec(id: "calico", name: "三花", style: .bicolor,
+                main: "#E39A4F", secondary: "#FAF6EE", accent: "#2E2A28", eye: "#D9A43B", tricolor: true),
+        PetSpec(id: "british-blue", name: "英短蓝猫", style: .solid,
+                main: "#8C97A6", secondary: "#A9B2BE", accent: "#6E7887", eye: "#E8A13A",
+                shape: .init(earSize: 0.8, bodyWidth: 1.12, headWidth: 1.16)),
+        PetSpec(id: "scottish-fold", name: "折耳猫", style: .tabby,
+                main: "#C9CDD3", secondary: "#F6F4F0", accent: "#6F747C", eye: "#E2B04A",
+                shape: .init(earStyle: .folded, headWidth: 1.08)),
+        PetSpec(id: "ragdoll", name: "布偶猫", style: .colorpoint,
+                main: "#7E7280", secondary: "#F7F2EC", accent: "#5E5463", eye: "#5FA8F0",
+                shape: .init(bodyWidth: 1.06, tailWidth: 1.12)),
+        PetSpec(id: "white", name: "小白", style: .solid,
+                main: "#F4F1EB", secondary: "#FFFFFF", accent: "#D9D3C9", eye: "#7FC4F2", eye2: "#E8B64A"),
+        PetSpec(id: "golden", name: "金渐层", style: .solid,
+                main: "#DDB070", secondary: "#F1D9A8", accent: "#B98A4C", eye: "#6FB86A",
+                shape: .init(earSize: 0.9, bodyWidth: 1.08, headWidth: 1.06, fluffy: true)),
+        // 德文卷毛（黑白）：黑头顶黑耳朵、大白脸、深蓝灰大眼睛、超大招风耳、卷胡须、身上小卷毛
+        PetSpec(id: "devon-rex", name: "德文卷毛", style: .bicolor,
+                main: "#2A2527", secondary: "#FBF8F4", accent: "#2A2527", eye: "#4C6787",
+                shape: .init(earSize: 1.65, bodyWidth: 0.64, tailWidth: 0.78, headWidth: 1.0,
+                             earFlare: 0.62, eyeScale: 0.94, curlyWhiskers: true, wavyCoat: true, headSize: 0.84, limbWidth: 0.68, headShape: .wedge),
+                whiteFace: true, whiteLegs: true)
+    ]
+
+    private init() {}
+
+    var all: [PetSpec] { Self.builtIns }
+
+    func pet(id: String) -> PetSpec? { all.first { $0.id == id } }
+
+    /// 当前选中的 PetSpec 猫；选的是经典猫时为 nil
+    var active: PetSpec? {
+        guard let id = CatSettings.shared.customPetID else { return nil }
+        if let cached = activeCache, cached.id == id { return cached }
+        activeCache = pet(id: id)
+        return activeCache
+    }
+
+    private var activeCache: PetSpec?
+
+    /// 切换到某只猫：PetSpec 猫同时把 coatTheme 切到它借用的那只（渲染器靠这个选画法）
+    func select(_ pet: PetSpec?) {
+        let settings = CatSettings.shared
+        if let pet {
+            settings.coatTheme = pet.style.baseCoat
+            settings.customPetID = pet.id
+        } else {
+            settings.customPetID = nil
+        }
+    }
+}

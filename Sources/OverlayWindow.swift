@@ -1,1 +1,251 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IEFwcEtpdAppbXBvcnQgUXVhcnR6Q29yZQoKZmluYWwgY2xhc3MgQ2F0Q2FudmFzVmlldzogTlNWaWV3IHsKICAgIGxldCBwaHlzaWNzID0gQ2F0UGh5c2ljcygpCiAgICB2YXIgb25SZXF1ZXN0UGVybWlzc2lvbjogKCgpIC0+IFZvaWQpPwogICAgdmFyIG9uUmlnaHRDbGlja01lbnU6ICgoTlNFdmVudCkgLT4gVm9pZCk/CgogICAgcHJpdmF0ZSB2YXIgbGFzdEhvdmVyQ2FudmFzUHQ6IENHUG9pbnQ/CiAgICBwcml2YXRlIHZhciBpc0RyYWdnaW5nID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGRyYWdTdGFydFNjcmVlblB0OiBDR1BvaW50ID0gLnplcm8KICAgIHByaXZhdGUgdmFyIGRyYWdTdGFydFdpbmRvd09yaWdpbjogQ0dQb2ludCA9IC56ZXJvCiAgICBwcml2YXRlIHZhciBpc1Nob3dpbmdPcGVuSGFuZCA9IGZhbHNlCgogICAgb3ZlcnJpZGUgdmFyIGlzRmxpcHBlZDogQm9vbCB7IHRydWUgfQogICAgb3ZlcnJpZGUgdmFyIGlzT3BhcXVlOiBCb29sIHsgZmFsc2UgfQogICAgb3ZlcnJpZGUgdmFyIGFjY2VwdHNGaXJzdFJlc3BvbmRlcjogQm9vbCB7IGZhbHNlIH0KCiAgICBvdmVycmlkZSBmdW5jIGRyYXcoXyBkaXJ0eVJlY3Q6IE5TUmVjdCkgewogICAgICAgIGd1YXJkIGxldCBjdHggPSBOU0dyYXBoaWNzQ29udGV4dC5jdXJyZW50Py5jZ0NvbnRleHQgZWxzZSB7IHJldHVybiB9CiAgICAgICAgY3R4LmNsZWFyKGJvdW5kcykKCiAgICAgICAgbGV0IHNjYWxlWCA9IGJvdW5kcy53aWR0aCAvIENhdFBoeXNpY3MuY2FudmFzU2l6ZS53aWR0aAogICAgICAgIGxldCBzY2FsZVkgPSBib3VuZHMuaGVpZ2h0IC8gQ2F0UGh5c2ljcy5jYW52YXNTaXplLmhlaWdodAogICAgICAgIGN0eC5zYXZlR1N0YXRlKCkKICAgICAgICBjdHguc2NhbGVCeSh4OiBzY2FsZVgsIHk6IHNjYWxlWSkKCiAgICAgICAgaWYgbGV0IGhhbmRvdmVyID0gQ2F0SGFuZG92ZXIuc2hhcmVkLnRpY2soKSB7CiAgICAgICAgICAgIENhdEhhbmRvdmVyLmRyYXcoZnJhbWU6IGhhbmRvdmVyLCBpbjogY3R4LCBwaHlzaWNzOiBwaHlzaWNzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5vdzogQ0FDdXJyZW50TWVkaWFUaW1lKCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGV0IHN0YXR1cyA9IElucHV0RW5naW5lLnNoYXJlZC5zdGF0dXMKICAgICAgICAgICAgQ2F0UmVuZGVyZXIuZHJhdyhpbjogY3R4LCBwaHlzaWNzOiBwaHlzaWNzLCBzaG93UGVybWlzc2lvblBpbGw6IHN0YXR1cy5uZWVkc0F0dGVudGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwZXJtaXNzaW9uUGlsbFRleHQ6IHN0YXR1cy5wZXJtaXNzaW9uUGlsbFRleHQpCiAgICAgICAgfQoKICAgICAgICBjdHgucmVzdG9yZUdTdGF0ZSgpCiAgICB9CgogICAgZnVuYyBjYW52YXNQb2ludChmcm9tU2NyZWVuUG9pbnQgc2NyZWVuUHQ6IENHUG9pbnQpIC0+IENHUG9pbnQ/IHsKICAgICAgICBndWFyZCBsZXQgd2luID0gd2luZG93IGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICBsZXQgZnJhbWUgPSB3aW4uZnJhbWUKICAgICAgICBndWFyZCBmcmFtZS5jb250YWlucyhzY3JlZW5QdCkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIGxldCBsb2NhbFggPSAoc2NyZWVuUHQueCAtIGZyYW1lLm1pblgpIC8gZnJhbWUud2lkdGggKiBDYXRQaHlzaWNzLmNhbnZhc1NpemUud2lkdGgKICAgICAgICAvLyBDb252ZXJ0IGJvdHRvbS11cCBzY3JlZW4gWSB0byBmbGlwcGVkIHRvcC1kb3duIGNhbnZhcyBZCiAgICAgICAgbGV0IGxvY2FsWSA9IChmcmFtZS5tYXhZIC0gc2NyZWVuUHQueSkgLyBmcmFtZS5oZWlnaHQgKiBDYXRQaHlzaWNzLmNhbnZhc1NpemUuaGVpZ2h0CiAgICAgICAgcmV0dXJuIENHUG9pbnQoeDogbG9jYWxYLCB5OiBsb2NhbFkpCiAgICB9CgogICAgLy8vIENhbGxlZCBvbiBldmVyeSA2MGZwcyB0aWNrIHRvIGhhbmRsZSBzbWFydCBjbGljay10aHJvdWdoIEFORCBwZXR0aW5nIHN0cm9rZXMuCiAgICBmdW5jIHVwZGF0ZUhvdmVyQW5kQ2xpY2tUaHJvdWdoKCkgewogICAgICAgIGd1YXJkIGxldCB3aW4gPSB3aW5kb3cgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGV0IHNjcmVlblB0ID0gTlNFdmVudC5tb3VzZUxvY2F0aW9uCiAgICAgICAgbGV0IHNob3dQaWxsID0gSW5wdXRFbmdpbmUuc2hhcmVkLnN0YXR1cy5uZWVkc0F0dGVudGlvbgoKICAgICAgICBpZiBpc0RyYWdnaW5nIHsKICAgICAgICAgICAgd2luLmlnbm9yZXNNb3VzZUV2ZW50cyA9IGZhbHNlCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgZ3VhcmQgbGV0IHB0ID0gY2FudmFzUG9pbnQoZnJvbVNjcmVlblBvaW50OiBzY3JlZW5QdCkgZWxzZSB7CiAgICAgICAgICAgIGxhc3RIb3ZlckNhbnZhc1B0ID0gbmlsCiAgICAgICAgICAgIGlmICF3aW4uaWdub3Jlc01vdXNlRXZlbnRzIHsKICAgICAgICAgICAgICAgIHdpbi5pZ25vcmVzTW91c2VFdmVudHMgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzZXRDdXJzb3JJZk5lZWRlZCgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgbGV0IHpvbmUgPSBDYXRSZW5kZXJlci5oaXRUZXN0KHBvaW50OiBwdCwgcGh5c2ljczogcGh5c2ljcywgc2hvd1Blcm1pc3Npb25QaWxsOiBzaG93UGlsbCkKCiAgICAgICAgLy8gUGV0dGluZyB0cmlnZ2VycyBzdHJpY3RseSBvbiB0aGUgY2F0J3MgaGVhZCAobmV2ZXIgb24ga2V5Ym9hcmQgb3IgdG9yc28pIQogICAgICAgIGlmIHpvbmUgPT0gLmhlYWQgewogICAgICAgICAgICBpZiBsZXQgcHJldiA9IGxhc3RIb3ZlckNhbnZhc1B0IHsKICAgICAgICAgICAgICAgIGxldCBkZWx0YSA9IGh5cG90KHB0LnggLSBwcmV2LngsIHB0LnkgLSBwcmV2LnkpCiAgICAgICAgICAgICAgICBpZiBkZWx0YSA+IDEuMiAmJiBkZWx0YSA8IDgwIHsKICAgICAgICAgICAgICAgICAgICBwaHlzaWNzLnJlZ2lzdGVyUGV0U3Ryb2tlKGNhbnZhc1BvaW50OiBwdCwgZGVsdGE6IGRlbHRhLCBpc0hlYWQ6IHRydWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGFzdEhvdmVyQ2FudmFzUHQgPSBwdAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxhc3RIb3ZlckNhbnZhc1B0ID0gbmlsCiAgICAgICAgfQoKICAgICAgICAvLyBTbWFydCBDbGljay1UaHJvdWdoIGxvZ2ljIChob2xkIE9wdGlvbiDijKUgdG8gdGVtcG9yYXJpbHkgdW5sb2NrIEZ1bGwgQ2xpY2stVGhyb3VnaCEpCiAgICAgICAgbGV0IG9wdGlvbkhlbGQgPSBOU0V2ZW50Lm1vZGlmaWVyRmxhZ3MuY29udGFpbnMoLm9wdGlvbikKICAgICAgICBpZiBDYXRTZXR0aW5ncy5zaGFyZWQuZnVsbENsaWNrVGhyb3VnaCAmJiAhb3B0aW9uSGVsZCB7CiAgICAgICAgICAgIC8vIEtlZXAgcGVybWlzc2lvbiBwaWxsIGNsaWNrYWJsZSBvbmx5IGlmIHBlcm1pc3Npb24gaXNuJ3QgZ3JhbnRlZCB5ZXQKICAgICAgICAgICAgd2luLmlnbm9yZXNNb3VzZUV2ZW50cyA9ICh6b25lICE9IC5wZXJtaXNzaW9uUGlsbCkKICAgICAgICAgICAgcmVzZXRDdXJzb3JJZk5lZWRlZCgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGV0IHNob3VsZENhcHR1cmUgPSAoem9uZSAhPSAubm9uZSkKICAgICAgICAgICAgaWYgd2luLmlnbm9yZXNNb3VzZUV2ZW50cyA9PSBzaG91bGRDYXB0dXJlIHsKICAgICAgICAgICAgICAgIHdpbi5pZ25vcmVzTW91c2VFdmVudHMgPSAhc2hvdWxkQ2FwdHVyZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHpvbmUgPT0gLmhlYWQgfHwgem9uZSA9PSAuYm9keSB7CiAgICAgICAgICAgICAgICBpZiAhaXNTaG93aW5nT3BlbkhhbmQgewogICAgICAgICAgICAgICAgICAgIE5TQ3Vyc29yLm9wZW5IYW5kLnNldCgpCiAgICAgICAgICAgICAgICAgICAgaXNTaG93aW5nT3BlbkhhbmQgPSB0cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSBpZiB6b25lID09IC5wZXJtaXNzaW9uUGlsbCB7CiAgICAgICAgICAgICAgICBOU0N1cnNvci5wb2ludGluZ0hhbmQuc2V0KCkKICAgICAgICAgICAgICAgIGlzU2hvd2luZ09wZW5IYW5kID0gZmFsc2UKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlc2V0Q3Vyc29ySWZOZWVkZWQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuYyByZXNldEN1cnNvcklmTmVlZGVkKCkgewogICAgICAgIGlmIGlzU2hvd2luZ09wZW5IYW5kIHsKICAgICAgICAgICAgTlNDdXJzb3IuYXJyb3cuc2V0KCkKICAgICAgICAgICAgaXNTaG93aW5nT3BlbkhhbmQgPSBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW5jIG1vdXNlRG93bih3aXRoIGV2ZW50OiBOU0V2ZW50KSB7CiAgICAgICAgZ3VhcmQgbGV0IHdpbiA9IHdpbmRvdyBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBsZXQgc2NyZWVuUHQgPSBOU0V2ZW50Lm1vdXNlTG9jYXRpb24KICAgICAgICBsZXQgc2hvd1BpbGwgPSBJbnB1dEVuZ2luZS5zaGFyZWQuc3RhdHVzLm5lZWRzQXR0ZW50aW9uCgogICAgICAgIGlmIGxldCBwdCA9IGNhbnZhc1BvaW50KGZyb21TY3JlZW5Qb2ludDogc2NyZWVuUHQpIHsKICAgICAgICAgICAgbGV0IHpvbmUgPSBDYXRSZW5kZXJlci5oaXRUZXN0KHBvaW50OiBwdCwgcGh5c2ljczogcGh5c2ljcywgc2hvd1Blcm1pc3Npb25QaWxsOiBzaG93UGlsbCkKICAgICAgICAgICAgaWYgem9uZSA9PSAucGVybWlzc2lvblBpbGwgewogICAgICAgICAgICAgICAgb25SZXF1ZXN0UGVybWlzc2lvbj8oKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlzRHJhZ2dpbmcgPSB0cnVlCiAgICAgICAgZHJhZ1N0YXJ0U2NyZWVuUHQgPSBzY3JlZW5QdAogICAgICAgIGRyYWdTdGFydFdpbmRvd09yaWdpbiA9IHdpbi5mcmFtZS5vcmlnaW4KICAgICAgICBOU0N1cnNvci5jbG9zZWRIYW5kLnNldCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuYyBtb3VzZURyYWdnZWQod2l0aCBldmVudDogTlNFdmVudCkgewogICAgICAgIGd1YXJkIGlzRHJhZ2dpbmcsIGxldCB3aW4gPSB3aW5kb3cgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGV0IGN1cnJlbnRTY3JlZW5QdCA9IE5TRXZlbnQubW91c2VMb2NhdGlvbgogICAgICAgIGxldCBuZXdPcmlnaW4gPSBDR1BvaW50KAogICAgICAgICAgICB4OiBkcmFnU3RhcnRXaW5kb3dPcmlnaW4ueCArIChjdXJyZW50U2NyZWVuUHQueCAtIGRyYWdTdGFydFNjcmVlblB0LngpLAogICAgICAgICAgICB5OiBkcmFnU3RhcnRXaW5kb3dPcmlnaW4ueSArIChjdXJyZW50U2NyZWVuUHQueSAtIGRyYWdTdGFydFNjcmVlblB0LnkpCiAgICAgICAgKQogICAgICAgIHdpbi5zZXRGcmFtZU9yaWdpbihuZXdPcmlnaW4pCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuYyBtb3VzZVVwKHdpdGggZXZlbnQ6IE5TRXZlbnQpIHsKICAgICAgICBndWFyZCBpc0RyYWdnaW5nLCBsZXQgd2luID0gd2luZG93IGVsc2UgeyByZXR1cm4gfQogICAgICAgIGlzRHJhZ2dpbmcgPSBmYWxzZQogICAgICAgIE5TQ3Vyc29yLm9wZW5IYW5kLnNldCgpCiAgICAgICAgLy8gU2F2ZSBwb3NpdGlvbgogICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoRG91YmxlKHdpbi5mcmFtZS5vcmlnaW4ueCksIGZvcktleTogIkNvb2xDYXQuUG9zWCIpCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChEb3VibGUod2luLmZyYW1lLm9yaWdpbi55KSwgZm9yS2V5OiAiQ29vbENhdC5Qb3NZIikKICAgIH0KCiAgICBvdmVycmlkZSBmdW5jIHJpZ2h0TW91c2VEb3duKHdpdGggZXZlbnQ6IE5TRXZlbnQpIHsKICAgICAgICBvblJpZ2h0Q2xpY2tNZW51PyhldmVudCkKICAgIH0KfQoKZmluYWwgY2xhc3MgT3ZlcmxheVdpbmRvdzogTlNQYW5lbCB7CiAgICBsZXQgY2F0VmlldyA9IENhdENhbnZhc1ZpZXcoKQoKICAgIGluaXQoKSB7CiAgICAgICAgbGV0IHNjYWxlID0gQ2F0U2V0dGluZ3Muc2hhcmVkLnNjYWxlCiAgICAgICAgbGV0IHNpemUgPSBDR1NpemUoCiAgICAgICAgICAgIHdpZHRoOiBDYXRQaHlzaWNzLmNhbnZhc1NpemUud2lkdGggKiBzY2FsZSwKICAgICAgICAgICAgaGVpZ2h0OiBDYXRQaHlzaWNzLmNhbnZhc1NpemUuaGVpZ2h0ICogc2NhbGUKICAgICAgICApCiAgICAgICAgbGV0IG9yaWdpbiA9IE92ZXJsYXlXaW5kb3cuaW5pdGlhbE9yaWdpbihmb3I6IHNpemUpCgogICAgICAgIHN1cGVyLmluaXQoCiAgICAgICAgICAgIGNvbnRlbnRSZWN0OiBDR1JlY3Qob3JpZ2luOiBvcmlnaW4sIHNpemU6IHNpemUpLAogICAgICAgICAgICBzdHlsZU1hc2s6IFsuYm9yZGVybGVzcywgLm5vbmFjdGl2YXRpbmdQYW5lbF0sCiAgICAgICAgICAgIGJhY2tpbmc6IC5idWZmZXJlZCwKICAgICAgICAgICAgZGVmZXI6IGZhbHNlCiAgICAgICAgKQoKICAgICAgICBpc09wYXF1ZSA9IGZhbHNlCiAgICAgICAgYmFja2dyb3VuZENvbG9yID0gLmNsZWFyCiAgICAgICAgaGFzU2hhZG93ID0gZmFsc2UKICAgICAgICBpc01vdmFibGUgPSBmYWxzZQogICAgICAgIGhpZGVzT25EZWFjdGl2YXRlID0gZmFsc2UKICAgICAgICBiZWNvbWVzS2V5T25seUlmTmVlZGVkID0gdHJ1ZQogICAgICAgIGFjY2VwdHNNb3VzZU1vdmVkRXZlbnRzID0gdHJ1ZQogICAgICAgIGlnbm9yZXNNb3VzZUV2ZW50cyA9IHRydWUKCiAgICAgICAgYXBwbHlXaW5kb3dMZXZlbEFuZEJlaGF2aW9yKCkKCiAgICAgICAgY2F0Vmlldy5mcmFtZSA9IENHUmVjdChvcmlnaW46IC56ZXJvLCBzaXplOiBzaXplKQogICAgICAgIGNhdFZpZXcuYXV0b3Jlc2l6aW5nTWFzayA9IFsud2lkdGgsIC5oZWlnaHRdCiAgICAgICAgY29udGVudFZpZXcgPSBjYXRWaWV3CiAgICB9CgogICAgZnVuYyBhcHBseVdpbmRvd0xldmVsQW5kQmVoYXZpb3IoKSB7CiAgICAgICAgaWYgQ2F0U2V0dGluZ3Muc2hhcmVkLmZ1bGxTY3JlZW5PdmVybGF5IHsKICAgICAgICAgICAgbGV2ZWwgPSAuc3RhdHVzQmFyCiAgICAgICAgICAgIGNvbGxlY3Rpb25CZWhhdmlvciA9IFsuY2FuSm9pbkFsbFNwYWNlcywgLmZ1bGxTY3JlZW5BdXhpbGlhcnksIC5zdGF0aW9uYXJ5LCAuaWdub3Jlc0N5Y2xlXQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxldmVsID0gLmZsb2F0aW5nCiAgICAgICAgICAgIGNvbGxlY3Rpb25CZWhhdmlvciA9IFsuY2FuSm9pbkFsbFNwYWNlcywgLnN0YXRpb25hcnksIC5pZ25vcmVzQ3ljbGVdCiAgICAgICAgfQogICAgfQoKICAgIGZ1bmMgYXBwbHlTY2FsZShfIG5ld1NjYWxlOiBDR0Zsb2F0KSB7CiAgICAgICAgQ2F0U2V0dGluZ3Muc2hhcmVkLnNjYWxlID0gbmV3U2NhbGUKICAgICAgICBsZXQgb2xkRnJhbWUgPSBmcmFtZQogICAgICAgIGxldCBuZXdTaXplID0gQ0dTaXplKAogICAgICAgICAgICB3aWR0aDogQ2F0UGh5c2ljcy5jYW52YXNTaXplLndpZHRoICogbmV3U2NhbGUsCiAgICAgICAgICAgIGhlaWdodDogQ2F0UGh5c2ljcy5jYW52YXNTaXplLmhlaWdodCAqIG5ld1NjYWxlCiAgICAgICAgKQogICAgICAgIC8vIEFuY2hvciBib3R0b20tY2VudGVyIHNvIHNjYWxpbmcgZmVlbHMgZ3JvdW5kZWQKICAgICAgICBsZXQgbmV3T3JpZ2luID0gQ0dQb2ludCgKICAgICAgICAgICAgeDogb2xkRnJhbWUubWlkWCAtIG5ld1NpemUud2lkdGggKiAwLjUsCiAgICAgICAgICAgIHk6IG9sZEZyYW1lLm1pblkKICAgICAgICApCiAgICAgICAgc2V0RnJhbWUoQ0dSZWN0KG9yaWdpbjogbmV3T3JpZ2luLCBzaXplOiBuZXdTaXplKSwgZGlzcGxheTogdHJ1ZSkKICAgICAgICBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc2V0KERvdWJsZShuZXdPcmlnaW4ueCksIGZvcktleTogIkNvb2xDYXQuUG9zWCIpCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChEb3VibGUobmV3T3JpZ2luLnkpLCBmb3JLZXk6ICJDb29sQ2F0LlBvc1kiKQogICAgfQoKICAgIGZ1bmMgcmVzZXRQb3NpdGlvbigpIHsKICAgICAgICBsZXQgb3JpZ2luID0gT3ZlcmxheVdpbmRvdy5kZWZhdWx0T3JpZ2luKGZvcjogZnJhbWUuc2l6ZSkKICAgICAgICBzZXRGcmFtZU9yaWdpbihvcmlnaW4pCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChEb3VibGUob3JpZ2luLngpLCBmb3JLZXk6ICJDb29sQ2F0LlBvc1giKQogICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoRG91YmxlKG9yaWdpbi55KSwgZm9yS2V5OiAiQ29vbENhdC5Qb3NZIikKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGluaXRpYWxPcmlnaW4oZm9yIHNpemU6IENHU2l6ZSkgLT4gQ0dQb2ludCB7CiAgICAgICAgbGV0IGQgPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQKICAgICAgICBpZiBkLm9iamVjdChmb3JLZXk6ICJDb29sQ2F0LlBvc1giKSAhPSBuaWwgJiYgZC5vYmplY3QoZm9yS2V5OiAiQ29vbENhdC5Qb3NZIikgIT0gbmlsIHsKICAgICAgICAgICAgbGV0IHggPSBDR0Zsb2F0KGQuZG91YmxlKGZvcktleTogIkNvb2xDYXQuUG9zWCIpKQogICAgICAgICAgICBsZXQgeSA9IENHRmxvYXQoZC5kb3VibGUoZm9yS2V5OiAiQ29vbENhdC5Qb3NZIikpCiAgICAgICAgICAgIGxldCBzYXZlZCA9IENHUG9pbnQoeDogeCwgeTogeSkKICAgICAgICAgICAgLy8gRW5zdXJlIHNhdmVkIG9yaWdpbiBpcyBzdGlsbCBvbiBhIGNvbm5lY3RlZCBkaXNwbGF5CiAgICAgICAgICAgIGxldCByZWN0ID0gQ0dSZWN0KG9yaWdpbjogc2F2ZWQsIHNpemU6IHNpemUpCiAgICAgICAgICAgIGlmIE5TU2NyZWVuLnNjcmVlbnMuY29udGFpbnMod2hlcmU6IHsgJDAuZnJhbWUuaW50ZXJzZWN0cyhyZWN0KSB9KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gc2F2ZWQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZGVmYXVsdE9yaWdpbihmb3I6IHNpemUpCiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBkZWZhdWx0T3JpZ2luKGZvciBzaXplOiBDR1NpemUpIC0+IENHUG9pbnQgewogICAgICAgIGxldCBzY3JlZW4gPSBOU1NjcmVlbi5tYWluPy52aXNpYmxlRnJhbWUgPz8gQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiAxNDQwLCBoZWlnaHQ6IDkwMCkKICAgICAgICByZXR1cm4gQ0dQb2ludCgKICAgICAgICAgICAgeDogc2NyZWVuLm1heFggLSBzaXplLndpZHRoIC0gMjgsCiAgICAgICAgICAgIHk6IHNjcmVlbi5taW5ZICsgMTgKICAgICAgICApCiAgICB9Cn0K
+import Foundation
+import AppKit
+import QuartzCore
+
+final class CatCanvasView: NSView {
+    let physics = CatPhysics()
+    var onRequestPermission: (() -> Void)?
+    var onRightClickMenu: ((NSEvent) -> Void)?
+
+    private var lastHoverCanvasPt: CGPoint?
+    private var isDragging = false
+    private var dragStartScreenPt: CGPoint = .zero
+    private var dragStartWindowOrigin: CGPoint = .zero
+    private var isShowingOpenHand = false
+
+    override var isFlipped: Bool { true }
+    override var isOpaque: Bool { false }
+    override var acceptsFirstResponder: Bool { false }
+
+    override func draw(_ dirtyRect: NSRect) {
+        guard let ctx = NSGraphicsContext.current?.cgContext else { return }
+        ctx.clear(bounds)
+
+        let scaleX = bounds.width / CatPhysics.canvasSize.width
+        let scaleY = bounds.height / CatPhysics.canvasSize.height
+        ctx.saveGState()
+        ctx.scaleBy(x: scaleX, y: scaleY)
+
+        if let handover = CatHandover.shared.tick() {
+            CatHandover.draw(frame: handover, in: ctx, physics: physics,
+                             now: CACurrentMediaTime())
+        } else {
+            let status = InputEngine.shared.status
+            CatRenderer.draw(in: ctx, physics: physics, showPermissionPill: status.needsAttention,
+                             permissionPillText: status.permissionPillText)
+        }
+
+        ctx.restoreGState()
+    }
+
+    func canvasPoint(fromScreenPoint screenPt: CGPoint) -> CGPoint? {
+        guard let win = window else { return nil }
+        let frame = win.frame
+        guard frame.contains(screenPt) else { return nil }
+        let localX = (screenPt.x - frame.minX) / frame.width * CatPhysics.canvasSize.width
+        // Convert bottom-up screen Y to flipped top-down canvas Y
+        let localY = (frame.maxY - screenPt.y) / frame.height * CatPhysics.canvasSize.height
+        return CGPoint(x: localX, y: localY)
+    }
+
+    /// Called on every 60fps tick to handle smart click-through AND petting strokes.
+    func updateHoverAndClickThrough() {
+        guard let win = window else { return }
+        let screenPt = NSEvent.mouseLocation
+        let showPill = InputEngine.shared.status.needsAttention
+
+        if isDragging {
+            win.ignoresMouseEvents = false
+            return
+        }
+
+        guard let pt = canvasPoint(fromScreenPoint: screenPt) else {
+            lastHoverCanvasPt = nil
+            if !win.ignoresMouseEvents {
+                win.ignoresMouseEvents = true
+            }
+            resetCursorIfNeeded()
+            return
+        }
+
+        let zone = CatRenderer.hitTest(point: pt, physics: physics, showPermissionPill: showPill)
+
+        // Petting triggers strictly on the cat's head (never on keyboard or torso)!
+        if zone == .head {
+            if let prev = lastHoverCanvasPt {
+                let delta = hypot(pt.x - prev.x, pt.y - prev.y)
+                if delta > 1.2 && delta < 80 {
+                    physics.registerPetStroke(canvasPoint: pt, delta: delta, isHead: true)
+                }
+            }
+            lastHoverCanvasPt = pt
+        } else {
+            lastHoverCanvasPt = nil
+        }
+
+        // Smart Click-Through logic (hold Option ⌥ to temporarily unlock Full Click-Through!)
+        let optionHeld = NSEvent.modifierFlags.contains(.option)
+        if CatSettings.shared.fullClickThrough && !optionHeld {
+            // Keep permission pill clickable only if permission isn't granted yet
+            win.ignoresMouseEvents = (zone != .permissionPill)
+            resetCursorIfNeeded()
+        } else {
+            let shouldCapture = (zone != .none)
+            if win.ignoresMouseEvents == shouldCapture {
+                win.ignoresMouseEvents = !shouldCapture
+            }
+            if zone == .head || zone == .body {
+                if !isShowingOpenHand {
+                    NSCursor.openHand.set()
+                    isShowingOpenHand = true
+                }
+            } else if zone == .permissionPill {
+                NSCursor.pointingHand.set()
+                isShowingOpenHand = false
+            } else {
+                resetCursorIfNeeded()
+            }
+        }
+    }
+
+    private func resetCursorIfNeeded() {
+        if isShowingOpenHand {
+            NSCursor.arrow.set()
+            isShowingOpenHand = false
+        }
+    }
+
+    override func mouseDown(with event: NSEvent) {
+        guard let win = window else { return }
+        let screenPt = NSEvent.mouseLocation
+        let showPill = InputEngine.shared.status.needsAttention
+
+        if let pt = canvasPoint(fromScreenPoint: screenPt) {
+            let zone = CatRenderer.hitTest(point: pt, physics: physics, showPermissionPill: showPill)
+            if zone == .permissionPill {
+                onRequestPermission?()
+                return
+            }
+        }
+
+        isDragging = true
+        dragStartScreenPt = screenPt
+        dragStartWindowOrigin = win.frame.origin
+        NSCursor.closedHand.set()
+    }
+
+    override func mouseDragged(with event: NSEvent) {
+        guard isDragging, let win = window else { return }
+        let currentScreenPt = NSEvent.mouseLocation
+        let newOrigin = CGPoint(
+            x: dragStartWindowOrigin.x + (currentScreenPt.x - dragStartScreenPt.x),
+            y: dragStartWindowOrigin.y + (currentScreenPt.y - dragStartScreenPt.y)
+        )
+        win.setFrameOrigin(newOrigin)
+    }
+
+    override func mouseUp(with event: NSEvent) {
+        guard isDragging, let win = window else { return }
+        isDragging = false
+        NSCursor.openHand.set()
+        // Save position
+        UserDefaults.standard.set(Double(win.frame.origin.x), forKey: "CoolCat.PosX")
+        UserDefaults.standard.set(Double(win.frame.origin.y), forKey: "CoolCat.PosY")
+    }
+
+    override func rightMouseDown(with event: NSEvent) {
+        onRightClickMenu?(event)
+    }
+}
+
+final class OverlayWindow: NSPanel {
+    let catView = CatCanvasView()
+
+    init() {
+        let scale = CatSettings.shared.scale
+        let size = CGSize(
+            width: CatPhysics.canvasSize.width * scale,
+            height: CatPhysics.canvasSize.height * scale
+        )
+        let origin = OverlayWindow.initialOrigin(for: size)
+
+        super.init(
+            contentRect: CGRect(origin: origin, size: size),
+            styleMask: [.borderless, .nonactivatingPanel],
+            backing: .buffered,
+            defer: false
+        )
+
+        isOpaque = false
+        backgroundColor = .clear
+        hasShadow = false
+        isMovable = false
+        hidesOnDeactivate = false
+        becomesKeyOnlyIfNeeded = true
+        acceptsMouseMovedEvents = true
+        ignoresMouseEvents = true
+
+        applyWindowLevelAndBehavior()
+
+        catView.frame = CGRect(origin: .zero, size: size)
+        catView.autoresizingMask = [.width, .height]
+        contentView = catView
+    }
+
+    func applyWindowLevelAndBehavior() {
+        if CatSettings.shared.fullScreenOverlay {
+            level = .statusBar
+            collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
+        } else {
+            level = .floating
+            collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle]
+        }
+    }
+
+    func applyScale(_ newScale: CGFloat) {
+        CatSettings.shared.scale = newScale
+        let oldFrame = frame
+        let newSize = CGSize(
+            width: CatPhysics.canvasSize.width * newScale,
+            height: CatPhysics.canvasSize.height * newScale
+        )
+        // Anchor bottom-center so scaling feels grounded
+        let newOrigin = CGPoint(
+            x: oldFrame.midX - newSize.width * 0.5,
+            y: oldFrame.minY
+        )
+        setFrame(CGRect(origin: newOrigin, size: newSize), display: true)
+        UserDefaults.standard.set(Double(newOrigin.x), forKey: "CoolCat.PosX")
+        UserDefaults.standard.set(Double(newOrigin.y), forKey: "CoolCat.PosY")
+    }
+
+    func resetPosition() {
+        let origin = OverlayWindow.defaultOrigin(for: frame.size)
+        setFrameOrigin(origin)
+        UserDefaults.standard.set(Double(origin.x), forKey: "CoolCat.PosX")
+        UserDefaults.standard.set(Double(origin.y), forKey: "CoolCat.PosY")
+    }
+
+    private static func initialOrigin(for size: CGSize) -> CGPoint {
+        let d = UserDefaults.standard
+        if d.object(forKey: "CoolCat.PosX") != nil && d.object(forKey: "CoolCat.PosY") != nil {
+            let x = CGFloat(d.double(forKey: "CoolCat.PosX"))
+            let y = CGFloat(d.double(forKey: "CoolCat.PosY"))
+            let saved = CGPoint(x: x, y: y)
+            // Ensure saved origin is still on a connected display
+            let rect = CGRect(origin: saved, size: size)
+            if NSScreen.screens.contains(where: { $0.frame.intersects(rect) }) {
+                return saved
+            }
+        }
+        return defaultOrigin(for: size)
+    }
+
+    private static func defaultOrigin(for size: CGSize) -> CGPoint {
+        let screen = NSScreen.main?.visibleFrame ?? CGRect(x: 0, y: 0, width: 1440, height: 900)
+        return CGPoint(
+            x: screen.maxX - size.width - 28,
+            y: screen.minY + 18
+        )
+    }
+}
